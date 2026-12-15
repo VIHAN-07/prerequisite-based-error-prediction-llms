@@ -1,0 +1,110 @@
+{
+  "report_kind": "RECONSTRUCTED REAL GROQ PILOT EMPIRICAL ANALYSIS",
+  "created_at": "2026-10-12T08:15:43.848Z",
+  "dataset": "C:\\Users\\saksham\\Downloads\\kst\\data\\reviewed_pilot.jsonl",
+  "models_evaluated": [
+    "openai/gpt-oss-20b",
+    "qwen/qwen3.8-27b"
+  ],
+  "total_targets_executed": 20,
+  "total_instances": 40,
+  "total_calls_verified": 400,
+  "unique_request_ids": 400,
+  "synthetic": false,
+  "outcome_taxonomy_summary": {
+    "m1": {
+      "correct": 15,
+      "mathematical_error": 1,
+      "non_evaluable": 0,
+      "operational_failure": 4,
+      "evaluable_total": 16,
+      "total": 20
+    },
+    "m2": {
+      "correct": 17,
+      "mathematical_error": 3,
+      "non_evaluable": 0,
+      "operational_failure": 0,
+      "evaluable_total": 20,
+      "total": 20
+    },
+    "pooled": {
+      "correct": 32,
+      "mathematical_error": 4,
+      "non_evaluable": 0,
+      "operational_failure": 4,
+      "evaluable_total": 36,
+      "total": 40
+    }
+  },
+  "conditional_feature_distributions": {
+    "correct": {
+      "n": 32,
+      "pps_mean": 0.9895833333333334,
+      "pps_std": 0.05892556509887897,
+      "matched_control_mean": 1,
+      "matched_control_std": 0,
+      "confidence_mean": 1,
+      "confidence_std": 0,
+      "consistency_mean": 0.9609375,
+      "consistency_std": 0.12872474697536201,
+      "entropy_mean": 0.12444401655859677,
+      "entropy_std": 0.27420227584855955
+    },
+    "mathematical_error": {
+      "n": 4,
+      "pps_mean": 1,
+      "pps_std": 0,
+      "matched_control_mean": 1,
+      "matched_control_std": 0,
+      "confidence_mean": 1,
+      "confidence_std": 0,
+      "consistency_mean": 0.6875,
+      "consistency_std": 0.23935677693908453,
+      "entropy_mean": 0.660444171574661,
+      "entropy_std": 0.49447391654754347
+    },
+    "operational_failure": {
+      "n": 4,
+      "pps_mean": 1,
+      "pps_std": 0,
+      "matched_control_mean": 1,
+      "matched_control_std": 0,
+      "confidence_mean": null,
+      "confidence_std": 0,
+      "consistency_mean": 0.25,
+      "consistency_std": 0.5,
+      "entropy_mean": 0.17328679513998632,
+      "entropy_std": 0.34657359027997264
+    }
+  },
+  "primary_estimand_math_errors": {
+    "target_field": "is_math_error",
+    "evaluable_n": 36,
+    "error_count": 4,
+    "base_rate": 0.1111111111111111,
+    "pr_auc_model_D": 0.4027777777777778,
+    "pr_auc_model_E": 0.4027777777777778,
+    "pr_auc_model_F": 0.4027777777777778,
+    "delta_ED": 0,
+    "delta_ED_ci_95": [
+      0,
+      0
+    ],
+    "delta_EF": 0,
+    "delta_EF_ci_95": [
+      0,
+      0
+    ],
+    "bootstrap_iterations": 2000
+  },
+  "cost_effectiveness": {
+    "baseline_calls_per_target": 4,
+    "prerequisite_calls_per_target": 7,
+    "matched_calls_per_target": 7,
+    "added_inference_overhead_percent": "+75.0%",
+    "observed_delta_pr_auc_primary": 0,
+    "verdict": "NEGATIVE — In the exploratory pilot, prerequisite probes incur +75.0% call overhead with zero empirical PR-AUC gain.",
+    "scientific_caveat": "Exploratory pilot sample contains only 4 evaluable mathematical errors (1 in M1, 3 in M2); estimate has wide uncertainty and confirms necessity of prospective N=400 confirmatory study."
+  }
+}

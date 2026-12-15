@@ -1,0 +1,17 @@
+{
+  "status": "PENDING",
+  "registry_url": null,
+  "registration_id": null,
+  "registered_at": null,
+  "attested_by": null,
+  "manual_verification_completed": false,
+  "precision_approved": false,
+  "no_final_outcomes_seen": false,
+  "registry_evidence_path": null,
+  "registry_evidence_sha256": null,
+  "config_sha256": null,
+  "manifest_sha256": null,
+  "code_sha256": null,
+  "freeze_sha256": null,
+  "development_models_sha256": null
+}

@@ -1,0 +1,30 @@
+{
+  "kind": "FROZEN_PROSPECTIVE_HARDCORE_ARITHMETIC_ROUTE_STRESS_V1",
+  "research_status": "PROSPECTIVE_EXPLORATORY_NOT_CONFIRMATORY",
+  "created_date": "2026-10-30",
+  "seed": "HARDCORE-GSM8K-FREEZE-2026-10-30-V2-NESTED",
+  "source": "GSM8K public test split (possible pretraining contamination)",
+  "total_targets": 120,
+  "development_targets": 24,
+  "evaluation_targets": 96,
+  "reference_steps_min": 4,
+  "nested_probe_design": "one raw calculation, one nested 2-stage candidate, one nested 3-stage candidate where obtainable",
+  "high_5plus": 90,
+  "medium_4": 30,
+  "n_requests_per_model": 1200,
+  "n_probes_per_target": 6,
+  "n_target_requests_per_target": 4,
+  "n_models_planned": 2,
+  "question_sha256": "2ca4eae772a4100b271cb00a689f5a08f1571590e0f58284d0d10b72afb8c438",
+  "keys_sha256": "5fe3ea5db06422841569de0c9be14b33df3438b8daa991b008ab882646e2b7b5",
+  "source_candidates_sha256": "68da7794610fd0774e95f72ae4e5edde884482d66ddf5b4fc496548878c1ca4e",
+  "prior_exposure_sha256": "a7d965224874d14ec39aa4c795a412a93073bad73c07006172a21f584cad354e",
+  "claim_limits": [
+    "Reference-step C is required only for the annotated reference route, not mathematically necessary for all possible routes.",
+    "F is a counterfactual calculation with perturbed operands and the same operator structure, not a genuinely unnecessary skill. This tests exact calculation specificity, NOT the original skill-level C-vs-F hypothesis.",
+    "Automatically generated questions have not been independently reviewed for validity or difficulty, and may be too easy.",
+    "The selected GSM8K test data are public and may be in model pretraining.",
+    "Even evaluation phase is prospective exploratory until probe construct validity and analysis plan approved independently.",
+    "Do not revise frozen bank in response to model outcomes."
+  ]
+}

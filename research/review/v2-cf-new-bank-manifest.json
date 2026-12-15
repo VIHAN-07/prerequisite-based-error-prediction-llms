@@ -1,0 +1,23 @@
+{
+  "kind": "V2_CF_PROVISIONAL_PILOT_SOURCE_MANIFEST",
+  "created": "2026-10-29",
+  "note": "New AI-authored probe texts are NOT independently signed/empirically difficulty matched. No GPU inference was run for them in this package.",
+  "counts": {
+    "targets": 12,
+    "standalone_probes": 72,
+    "C": 36,
+    "F": 36,
+    "target_repeats": 36
+  },
+  "sha256": {
+    "review/v2-cf-72-new-probes-QUESTIONS.jsonl": "b4357fae7cd7f2f6b7187b0ee44f97edda5a21c34d499da73de2cada2040897c",
+    "review/v2-cf-72-new-probes-PRIVATE-KEYS.json": "bff956a7f25063c6bbb9627f5080f49a5be9d665ce452b2e45e6367cd76c86ff",
+    "review/v2-cf-72-new-probes-REVIEW.csv": "704d4158f3dc94d26db21c28a0eae2d1ae1a41030ebe33e4dd5239c9dac67e5c",
+    "review/v2-cf-36-target-repeats-QUESTIONS.jsonl": "614c01029c1b3e9b5c87771fa112f4f945f98e6359ce066c2af75a4cbc3022fa",
+    "review/v2-cf-12-targets-PRIVATE-KEYS.json": "e33a44de79fdea0c3645199f199e91c6440cb1caedf7ebca20608cc657defaf9",
+    "scripts/rtx3050-v2-cf-target-repeats.mjs": "0f3a539c82b5ae03effa4a6db0134901afa062482776fdbcc91e06b9c79e71f6",
+    "scripts/v2-cf-score-lib.mjs": "1592112641d40ac8f9cff4ad7144d3bd33f9710e02c1004b7b2402cd77eb13ba",
+    "scripts/v2-cf-analyze.mjs": "c457145c632ad940918d67bc32f5795c3e14df3352d4ca3c035c754f8c168609"
+  },
+  "review": "USER-ADOPTED ADJUDICATION APPLIES TO PRIOR V2 TARGET OUTCOMES ONLY, NOT FRESH 72 PROBE FORMS"
+}

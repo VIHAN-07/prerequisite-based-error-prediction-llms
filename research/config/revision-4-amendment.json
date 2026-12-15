@@ -1,0 +1,46 @@
+{
+  "revision": 4,
+  "prepared_on": "2026-10-22",
+  "protocol_date": "2026-10-21",
+  "status": "UNREGISTERED_PRE_TEST_AMENDMENT",
+  "human_approval": "PENDING",
+  "new_provider_inference_calls": 0,
+  "scientific_results": "No new calibrated C/F or confirmatory outcomes",
+  "changes": [
+    "Different stable request seeds across logical samples; unchanged seed for a retried job",
+    "Explicit per-model reasoning settings and provider/config/code/request provenance",
+    "First-answer agreement added to all predictors using their four/seven-sample window",
+    "Unique calibration forms across selection and validation; expanded level-zero calibration candidate range only",
+    "Known exploratory target/proposal exposure screened by identifier and question text; recorded semantic families excluded",
+    "Complete cohort job sets required; omission of entire target/model blocks rejected",
+    "Transfer claims explicitly exploratory; final GSM8K family alone confirmatory",
+    "Readiness and manuscript wording corrected; independent review remains pending"
+  ],
+  "conditional_planned_targets": {
+    "development_fit": 200,
+    "development_threshold": 100,
+    "test": 480,
+    "transfer": 200
+  },
+  "original_calibration_audit": {
+    "forms": 2700,
+    "unique_texts": 2635,
+    "duplicate_groups": 47,
+    "cross_role_duplicate_groups": 28
+  },
+  "replacement_calibration": {
+    "forms": 2700,
+    "unique_texts": 2700,
+    "cross_role_duplicate_groups": 0,
+    "human_review": "PENDING",
+    "difficulty_measurement": "PENDING"
+  },
+  "additional_exposed_candidates": {"GSM8K": 11, "SVAMP": 5},
+  "maximum_exact_unexposed_candidates": {"GSM8K": 1268, "SVAMP": 955},
+  "semantic_family_review": "PENDING; can further reduce eligibility",
+  "primary_contrast": "AP(C)-AP(F)",
+  "companion_contrasts": ["AP(C)-AP(D)", "AP(C)-AP(E)"],
+  "inference_family": "Three final-test contrasts with Bonferroni-adjusted 98.333333% bootstrap intervals",
+  "claim": "Candidate controlled comparison, not established novelty or effect",
+  "registration_record": null
+}

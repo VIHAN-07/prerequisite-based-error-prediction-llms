@@ -1,0 +1,57 @@
+{
+  "id": "gsm8k-test-0001",
+  "source": "GSM8K test",
+  "source_id": "official-test-row-id",
+  "candidate_status": "reviewed-and-locked",
+  "provenance": {
+    "license_or_terms": "Record the applicable official benchmark license or terms.",
+    "official_split": "test",
+    "recorded_from": "Official dataset release URL, revision, and retrieval date."
+  },
+  "target": {
+    "question": "Copy the official benchmark question here.",
+    "gold_answer": "42",
+    "topic": "rate",
+    "difficulty": "medium",
+    "format": "numeric",
+    "template_family": "source-template-family-12"
+  },
+  "skills": [
+    {"id": "unit-rate", "name": "unit rate"},
+    {"id": "whole-number-multiplication", "name": "whole-number multiplication"}
+  ],
+  "split_group": "source-template-family-12",
+  "outer_fold": 0,
+  "fold_assignment": {"folds": 5, "seed": "outer-fold-v1", "group": "source-template-family-12"},
+  "mapping": {
+    "standard_solution_route": "Describe the outcome-blind standard route here.",
+    "prerequisite_relations": [
+      {"probe_id": "p1", "skill_id": "unit-rate", "target_step": "State the exact required target step."},
+      {"probe_id": "p2", "skill_id": "whole-number-multiplication", "target_step": "State the exact required target step."},
+      {"probe_id": "p3", "skill_id": "unit-conversion", "target_step": "State the exact required target step."}
+    ]
+  },
+  "prerequisite_probes": [
+    {"id": "p1", "question": "Standalone, leakage-safe probe.", "gold_answer": "0", "skill_id": "unit-rate", "rationale": "Names the required target-solution step.", "provenance": {"source_or_author": "Official item ID or named author", "reference_verified_by": "reviewer-A", "parser_type": "exact-rational", "standalone_checked": true, "leakage_screened": true}},
+    {"id": "p2", "question": "Standalone, leakage-safe probe.", "gold_answer": "0", "skill_id": "whole-number-multiplication", "rationale": "Names the required target-solution step.", "provenance": {"source_or_author": "Official item ID or named author", "reference_verified_by": "reviewer-A", "parser_type": "exact-rational", "standalone_checked": true, "leakage_screened": true}},
+    {"id": "p3", "question": "Standalone, leakage-safe probe.", "gold_answer": "0", "skill_id": "unit-conversion", "rationale": "Names the required target-solution step.", "provenance": {"source_or_author": "Official item ID or named author", "reference_verified_by": "reviewer-A", "parser_type": "exact-rational", "standalone_checked": true, "leakage_screened": true}}
+  ],
+  "matched_controls": [
+    {"id": "c1", "question": "Matched but non-prerequisite question.", "gold_answer": "0", "skill_id": "unrelated-same-domain-skill", "paired_prerequisite_id": "p1", "rationale": "States why this is not a prerequisite.", "matched_on": ["domain", "difficulty", "format", "length", "operation_count"], "provenance": {"source_or_author": "Official item ID or named author", "reference_verified_by": "reviewer-A", "parser_type": "exact-rational", "standalone_checked": true, "leakage_screened": true}},
+    {"id": "c2", "question": "Matched but non-prerequisite question.", "gold_answer": "0", "skill_id": "unrelated-same-domain-skill", "paired_prerequisite_id": "p2", "rationale": "States why this is not a prerequisite.", "matched_on": ["domain", "difficulty", "format", "length", "operation_count"], "provenance": {"source_or_author": "Official item ID or named author", "reference_verified_by": "reviewer-A", "parser_type": "exact-rational", "standalone_checked": true, "leakage_screened": true}},
+    {"id": "c3", "question": "Matched but non-prerequisite question.", "gold_answer": "0", "skill_id": "unrelated-same-domain-skill", "paired_prerequisite_id": "p3", "rationale": "States why this is not a prerequisite.", "matched_on": ["domain", "difficulty", "format", "length", "operation_count"], "provenance": {"source_or_author": "Official item ID or named author", "reference_verified_by": "reviewer-A", "parser_type": "exact-rational", "standalone_checked": true, "leakage_screened": true}}
+  ],
+  "random_controls": [
+    {"id": "r1", "question": "Exact copied source prerequisite probe after lock.", "gold_answer": "0", "skill_id": "same-domain-skill", "source_target_id": "gsm8k-test-0002", "source_probe_id": "p2", "rationale": "Document source target and randomization stratum.", "matched_on": ["source", "difficulty", "outer-fold"]},
+    {"id": "r2", "question": "Exact copied source prerequisite probe after lock.", "gold_answer": "0", "skill_id": "same-domain-skill", "source_target_id": "gsm8k-test-0003", "source_probe_id": "p1", "rationale": "Document source target and randomization stratum.", "matched_on": ["source", "difficulty", "outer-fold"]},
+    {"id": "r3", "question": "Exact copied source prerequisite probe after lock.", "gold_answer": "0", "skill_id": "same-domain-skill", "source_target_id": "gsm8k-test-0004", "source_probe_id": "p3", "rationale": "Document source target and randomization stratum.", "matched_on": ["source", "difficulty", "outer-fold"]}
+  ],
+  "randomization": {"seed": "randomized-edge-v1", "method": "same-source/difficulty/fold prerequisite-probe permutation after annotation lock"},
+  "annotations": {
+    "mapper": {"reviewer_id": "reviewer-A", "decision": "pass", "rationale": "Initial, outcome-blind mapping.", "outcome_blind": true, "timestamp": "2026-10-11T00:00:00Z", "checklist": {"prerequisite_relations": "pass", "probes_standalone": "pass", "controls_non_prerequisite": "pass", "matching": "pass", "leakage": "pass", "reference_answers": "pass"}},
+    "independent_reviewer": {"reviewer_id": "reviewer-B", "decision": "pass", "rationale": "Independent outcome-blind review.", "outcome_blind": true, "timestamp": "2026-10-11T00:30:00Z", "checklist": {"prerequisite_relations": "pass", "probes_standalone": "pass", "controls_non_prerequisite": "pass", "matching": "pass", "leakage": "pass", "reference_answers": "pass"}},
+    "audit": {"selected": false, "selection_method": "stratified-random-v1", "stratum": "GSM8K test|rate|medium"},
+    "lock_timestamp": "2026-10-11T00:00:00Z",
+    "taxonomy_version": "1.0"
+  }
+}

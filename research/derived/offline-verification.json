@@ -1,0 +1,133 @@
+{
+  "as_of": "2026-10-25",
+  "external_inference_calls": 0,
+  "checks": [
+    {
+      "name": "test",
+      "command": [
+        "/opt/nvm/versions/node/v22.16.0/bin/node",
+        "--test",
+        "test/evidence-audit.test.mjs",
+        "test/research.test.mjs",
+        "test/integrity.test.mjs",
+        "test/feasibility.test.mjs"
+      ],
+      "exit_code": 0,
+      "status": "PASS",
+      "seconds": 0.627
+    },
+    {
+      "name": "pipeline",
+      "command": [
+        "/opt/nvm/versions/node/v22.16.0/bin/node",
+        "scripts/verify-pipeline.mjs"
+      ],
+      "exit_code": 0,
+      "status": "PASS",
+      "seconds": 3.744
+    },
+    {
+      "name": "pilot",
+      "command": [
+        "/opt/nvm/versions/node/v22.16.0/bin/node",
+        "scripts/reproduce-pilot.mjs"
+      ],
+      "exit_code": 0,
+      "status": "PASS",
+      "seconds": 0.477
+    },
+    {
+      "name": "observed",
+      "command": [
+        "/opt/nvm/versions/node/v22.16.0/bin/node",
+        "scripts/audit-observed-evidence.mjs"
+      ],
+      "exit_code": 0,
+      "status": "PASS",
+      "seconds": 0.035
+    },
+    {
+      "name": "archive",
+      "command": [
+        "/opt/nvm/versions/node/v22.16.0/bin/node",
+        "scripts/audit-archive.mjs"
+      ],
+      "exit_code": 0,
+      "status": "PASS",
+      "seconds": 0.155
+    },
+    {
+      "name": "feasibility",
+      "command": [
+        "/opt/nvm/versions/node/v22.16.0/bin/node",
+        "scripts/audit-cohort-feasibility.mjs"
+      ],
+      "exit_code": 0,
+      "status": "PASS",
+      "seconds": 0.133
+    },
+    {
+      "name": "budget",
+      "command": [
+        "/opt/nvm/versions/node/v22.16.0/bin/node",
+        "scripts/plan-budget.mjs"
+      ],
+      "exit_code": 0,
+      "status": "PASS",
+      "seconds": 0.038
+    },
+    {
+      "name": "sample-size",
+      "command": [
+        "/opt/nvm/versions/node/v22.16.0/bin/node",
+        "scripts/plan-sample-size.mjs"
+      ],
+      "exit_code": 0,
+      "status": "PASS",
+      "seconds": 0.485
+    },
+    {
+      "name": "smoke-dry",
+      "command": [
+        "/opt/nvm/versions/node/v22.16.0/bin/node",
+        "scripts/run-study.mjs",
+        "--mode",
+        "dry-run",
+        "--phase",
+        "smoke",
+        "--out",
+        "runs/verification-smoke-eb4c6b711a15"
+      ],
+      "exit_code": 0,
+      "status": "PASS",
+      "seconds": 0.093
+    },
+    {
+      "name": "feasibility-dry",
+      "command": [
+        "/opt/nvm/versions/node/v22.16.0/bin/node",
+        "exploratory/feasibility.mjs",
+        "--mode",
+        "dry-run",
+        "--out",
+        "runs/exploratory-feasibility-dry-eb4c6b711a15"
+      ],
+      "exit_code": 0,
+      "status": "PASS",
+      "seconds": 0.202
+    },
+    {
+      "name": "readiness",
+      "command": [
+        "/opt/nvm/versions/node/v22.16.0/bin/node",
+        "scripts/audit-readiness.mjs",
+        "--strict"
+      ],
+      "exit_code": 2,
+      "status": "EXPECTED_RESEARCH_BLOCK",
+      "seconds": 0.14
+    }
+  ],
+  "software_passed": true,
+  "scientific_readiness": "PENDING independent review, calibration and confirmatory outcomes"
+}

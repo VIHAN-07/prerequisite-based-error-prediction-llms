@@ -1,0 +1,348 @@
+{
+  "as_of": "2026-10-22",
+  "status": "AI_ASSISTED_ARITHMETIC_ONLY",
+  "human_approval": false,
+  "external_inference_calls": 0,
+  "caution": "All five targets are exposed development material. Correct keys do not establish topicality, route exclusion, matched difficulty or novelty.",
+  "probe_checks": 30,
+  "probe_key_matches": 30,
+  "checks": [
+    {
+      "target_id": "gsm8k-0730",
+      "arm": "C",
+      "probe_index": 0,
+      "expression": "3/5 * 400",
+      "computed_exact": "240",
+      "saved_key": "240",
+      "matches": true
+    },
+    {
+      "target_id": "gsm8k-0730",
+      "arm": "C",
+      "probe_index": 1,
+      "expression": "5000 - 1200",
+      "computed_exact": "3800",
+      "saved_key": "3800",
+      "matches": true
+    },
+    {
+      "target_id": "gsm8k-0730",
+      "arm": "C",
+      "probe_index": 2,
+      "expression": "450 * (1 - 2/3)",
+      "computed_exact": "150",
+      "saved_key": "150",
+      "matches": true
+    },
+    {
+      "target_id": "gsm8k-0730",
+      "arm": "F",
+      "probe_index": 0,
+      "expression": "48 - 35 percentage points",
+      "computed_exact": "13",
+      "saved_key": "13",
+      "matches": true
+    },
+    {
+      "target_id": "gsm8k-0730",
+      "arm": "F",
+      "probe_index": 1,
+      "expression": "(12 + 18 + 30) / 3",
+      "computed_exact": "20",
+      "saved_key": "20",
+      "matches": true
+    },
+    {
+      "target_id": "gsm8k-0730",
+      "arm": "F",
+      "probe_index": 2,
+      "expression": "max(3/7, 4/9)",
+      "computed_exact": "4/9",
+      "saved_key": "4/9",
+      "matches": true
+    },
+    {
+      "target_id": "gsm8k-0411",
+      "arm": "C",
+      "probe_index": 0,
+      "expression": "5.60 / 2",
+      "computed_exact": "14/5",
+      "saved_key": "2.8",
+      "matches": true
+    },
+    {
+      "target_id": "gsm8k-0411",
+      "arm": "C",
+      "probe_index": 1,
+      "expression": "4 * 0.35",
+      "computed_exact": "7/5",
+      "saved_key": "1.4",
+      "matches": true
+    },
+    {
+      "target_id": "gsm8k-0411",
+      "arm": "C",
+      "probe_index": 2,
+      "expression": "15 - 4.50 - 3.25",
+      "computed_exact": "29/4",
+      "saved_key": "7.25",
+      "matches": true
+    },
+    {
+      "target_id": "gsm8k-0411",
+      "arm": "F",
+      "probe_index": 0,
+      "expression": "10 * 1.08",
+      "computed_exact": "54/5",
+      "saved_key": "10.8",
+      "matches": true
+    },
+    {
+      "target_id": "gsm8k-0411",
+      "arm": "F",
+      "probe_index": 1,
+      "expression": "2.5 * 16",
+      "computed_exact": "40",
+      "saved_key": "40",
+      "matches": true
+    },
+    {
+      "target_id": "gsm8k-0411",
+      "arm": "F",
+      "probe_index": 2,
+      "expression": "(0.50 + 0.75 + 1.00) / 3",
+      "computed_exact": "3/4",
+      "saved_key": "0.75",
+      "matches": true
+    },
+    {
+      "target_id": "gsm8k-0832",
+      "arm": "C",
+      "probe_index": 0,
+      "expression": "7 - 4",
+      "computed_exact": "3",
+      "saved_key": "3",
+      "matches": true
+    },
+    {
+      "target_id": "gsm8k-0832",
+      "arm": "C",
+      "probe_index": 1,
+      "expression": "2 + 3 + 5",
+      "computed_exact": "10",
+      "saved_key": "10",
+      "matches": true
+    },
+    {
+      "target_id": "gsm8k-0832",
+      "arm": "C",
+      "probe_index": 2,
+      "expression": "100 + 12 * 5",
+      "computed_exact": "160",
+      "saved_key": "160",
+      "matches": true
+    },
+    {
+      "target_id": "gsm8k-0832",
+      "arm": "F",
+      "probe_index": 0,
+      "expression": "200 * (1 - 15/100)",
+      "computed_exact": "170",
+      "saved_key": "170",
+      "matches": true
+    },
+    {
+      "target_id": "gsm8k-0832",
+      "arm": "F",
+      "probe_index": 1,
+      "expression": "12 * 9",
+      "computed_exact": "108",
+      "saved_key": "108",
+      "matches": true
+    },
+    {
+      "target_id": "gsm8k-0832",
+      "arm": "F",
+      "probe_index": 2,
+      "expression": "(40 + 50 + 60) / 3",
+      "computed_exact": "50",
+      "saved_key": "50",
+      "matches": true
+    },
+    {
+      "target_id": "gsm8k-0148",
+      "arm": "C",
+      "probe_index": 0,
+      "expression": "50 / 2",
+      "computed_exact": "25",
+      "saved_key": "25",
+      "matches": true
+    },
+    {
+      "target_id": "gsm8k-0148",
+      "arm": "C",
+      "probe_index": 1,
+      "expression": "2 * 35",
+      "computed_exact": "70",
+      "saved_key": "70",
+      "matches": true
+    },
+    {
+      "target_id": "gsm8k-0148",
+      "arm": "C",
+      "probe_index": 2,
+      "expression": "20 - 8 + 15",
+      "computed_exact": "27",
+      "saved_key": "27",
+      "matches": true
+    },
+    {
+      "target_id": "gsm8k-0148",
+      "arm": "F",
+      "probe_index": 0,
+      "expression": "(150-120)/120 * 100",
+      "computed_exact": "25",
+      "saved_key": "25",
+      "matches": true
+    },
+    {
+      "target_id": "gsm8k-0148",
+      "arm": "F",
+      "probe_index": 1,
+      "expression": "(12+18+24)/3",
+      "computed_exact": "18",
+      "saved_key": "18",
+      "matches": true
+    },
+    {
+      "target_id": "gsm8k-0148",
+      "arm": "F",
+      "probe_index": 2,
+      "expression": "4 * 3",
+      "computed_exact": "12",
+      "saved_key": "12",
+      "matches": true
+    },
+    {
+      "target_id": "gsm8k-1123",
+      "arm": "C",
+      "probe_index": 0,
+      "expression": "7 * 12",
+      "computed_exact": "84",
+      "saved_key": "84",
+      "matches": true
+    },
+    {
+      "target_id": "gsm8k-1123",
+      "arm": "C",
+      "probe_index": 1,
+      "expression": "5 + 8 + 12",
+      "computed_exact": "25",
+      "saved_key": "25",
+      "matches": true
+    },
+    {
+      "target_id": "gsm8k-1123",
+      "arm": "C",
+      "probe_index": 2,
+      "expression": "(500-320)/4",
+      "computed_exact": "45",
+      "saved_key": "45",
+      "matches": true
+    },
+    {
+      "target_id": "gsm8k-1123",
+      "arm": "F",
+      "probe_index": 0,
+      "expression": "(15-12)/12 * 100",
+      "computed_exact": "25",
+      "saved_key": "25",
+      "matches": true
+    },
+    {
+      "target_id": "gsm8k-1123",
+      "arm": "F",
+      "probe_index": 1,
+      "expression": "median(8,12,16,20,24)",
+      "computed_exact": "16",
+      "saved_key": "16",
+      "matches": true
+    },
+    {
+      "target_id": "gsm8k-1123",
+      "arm": "F",
+      "probe_index": 2,
+      "expression": "80 * (1 - 20/100)",
+      "computed_exact": "64",
+      "saved_key": "64",
+      "matches": true
+    }
+  ],
+  "target_interpretations": [
+    {
+      "target_id": "gsm8k-0730",
+      "saved_key": "1000/1",
+      "interpretations": [
+        {
+          "expression": "5000 * (1 - 2/5) * (1 - 2/3)",
+          "computed_exact": "1000",
+          "matches_saved_key": true
+        }
+      ],
+      "ambiguity_review_needed": false
+    },
+    {
+      "target_id": "gsm8k-0411",
+      "saved_key": "3/1",
+      "interpretations": [
+        {
+          "expression": "10 - (3 + 3/2) - 1.50 - 4*0.25",
+          "computed_exact": "3",
+          "matches_saved_key": true
+        }
+      ],
+      "ambiguity_review_needed": false
+    },
+    {
+      "target_id": "gsm8k-0832",
+      "saved_key": "324/1",
+      "interpretations": [
+        {
+          "expression": "category allowances: 129 + 15*((6-4)+(2-1)+(20-10))",
+          "computed_exact": "324",
+          "matches_saved_key": true
+        },
+        {
+          "expression": "pooled allowance interpretation: 129 + 15*((6+2+20)-(4+2+1+10))",
+          "computed_exact": "294",
+          "matches_saved_key": false
+        }
+      ],
+      "ambiguity_review_needed": true
+    },
+    {
+      "target_id": "gsm8k-0148",
+      "saved_key": "75/1",
+      "interpretations": [
+        {
+          "expression": "30 - 30/2 + 2*30",
+          "computed_exact": "75",
+          "matches_saved_key": true
+        }
+      ],
+      "ambiguity_review_needed": false
+    },
+    {
+      "target_id": "gsm8k-1123",
+      "saved_key": "18/1",
+      "interpretations": [
+        {
+          "expression": "(400-20)/10 - (2*6 + 2*4)",
+          "computed_exact": "18",
+          "matches_saved_key": true
+        }
+      ],
+      "ambiguity_review_needed": false
+    }
+  ]
+}

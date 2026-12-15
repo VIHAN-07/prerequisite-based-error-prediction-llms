@@ -1,0 +1,11 @@
+{
+  "source_files": {
+    "evidence/2026-10-29-v2/raw-runs/v2-target-phi3/manifest.json": "cf67c8daebc9c6783385ba44d0706bad1ae48b8790232543d1430d7d648e873a",
+    "evidence/2026-10-29-v2/raw-runs/v2-target-phi3/responses.jsonl": "df8f00da421708fec734ad62f90fbfa40b64b819395c7509f83ef32b706fada8",
+    "evidence/2026-10-29-v2/raw-runs/v2-target-qwen-cuda-4096-01/manifest.json": "e0ec21bc47dd2ad54a16a6cf09ad77f7e8682fc9ce03794ada15c53bdde824ba",
+    "evidence/2026-10-29-v2/raw-runs/v2-target-qwen-cuda-4096-01/responses.jsonl": "ec174ea5f573b2405f95f19a97d0a46245add750dbfe0816709dd638c67876c0",
+    "review/v2-adjudication-user-attested.json": "b775b143e15a5b414af0a0c7bd9a2e9987c875f6da4b4a5ed92623320b2ae0c4"
+  },
+  "not_a_C_F_hypothesis_test": true,
+  "date": "2026-10-29"
+}

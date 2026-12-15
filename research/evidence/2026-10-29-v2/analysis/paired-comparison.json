@@ -1,0 +1,89 @@
+{
+  "label": "EXPLORATORY POSTHOC USER-ADOPTED AI-ASSISTED ADJUDICATION; NOT A C/F TEST",
+  "date": "2026-10-29",
+  "frozen_question_sha256": "65231e4d2a281637885ffa8a07c8d2af077613efa2074ae825d081edd9af9f66",
+  "data_origin": {
+    "phi": "v2-target-phi3(1).zip",
+    "qwen": "v2-target-qwen-cuda-4096-01.zip"
+  },
+  "raw": {
+    "phi": {
+      "benchmark_matches": 31,
+      "benchmark_disagreements": 20,
+      "needs_manual_parse": 9,
+      "truncated": 0
+    },
+    "qwen": {
+      "benchmark_matches": 51,
+      "benchmark_disagreements": 5,
+      "needs_manual_parse": 0,
+      "truncated": 4
+    }
+  },
+  "review": {
+    "status": "USER_DIRECTED_ADOPTION_OF_AI_ASSISTED_ADJUDICATION_FOR_DEVELOPMENT_ANALYSIS",
+    "original_unfilled_signatures": true,
+    "excluded_ids": [
+      "gsm8k-0354",
+      "gsm8k-0653",
+      "gsm8k-0783",
+      "gsm8k-0797",
+      "svamp-0998"
+    ],
+    "phi_recovered_correct_ids": [
+      "gsm8k-0710",
+      "gsm8k-0928",
+      "gsm8k-1053",
+      "gsm8k-1087",
+      "gsm8k-1284"
+    ],
+    "qwen_equivalent_percentage_id": "gsm8k-0807"
+  },
+  "retained": {
+    "n": 55,
+    "phi_correct": 36,
+    "phi_wrong": 19,
+    "qwen_correct": 52,
+    "qwen_wrong": 1,
+    "qwen_truncated": 2
+  },
+  "paired": {
+    "n": 53,
+    "phi_correct": 35,
+    "qwen_correct": 52,
+    "phi_accuracy": 0.660377358490566,
+    "qwen_accuracy": 0.9811320754716981,
+    "delta_accuracy_qwen_minus_phi": 0.32075471698113206,
+    "contingency": {
+      "both_correct": 35,
+      "phi_only_correct": 0,
+      "qwen_only_correct": 17,
+      "both_wrong": 1
+    },
+    "wilson_phi": [
+      0.5259478663754829,
+      0.7731296089867581
+    ],
+    "wilson_qwen": [
+      0.9005708794749876,
+      0.9966615466117361
+    ],
+    "paired_bootstrap_percentile_95": [
+      0.20754716981132076,
+      0.4528301886792453
+    ],
+    "paired_bootstrap_seed": 20261029,
+    "paired_bootstrap_samples": 20000,
+    "exact_two_sided_mcnemar_p_exploratory": 0.0000152587890625
+  },
+  "limitations": [
+    "Post-hoc adjudication following exposure to model outputs",
+    "No per-row independently signed human review artifact in uploaded files",
+    "55 targets selected after adjudication: 5 excluded, not random",
+    "53 matched complete responses excludes 2 truncated Qwen answers",
+    "Model context, output limit and backend differ, so ability comparison not isolated",
+    "Answer-key matches not a complete step-by-step human proof of each of 60 problems",
+    "No V2 C or F probe outcomes, so no prerequisite predictive-validity estimate",
+    "These 60 are development-exposed; cannot be reused as untouched confirmatory data"
+  ]
+}

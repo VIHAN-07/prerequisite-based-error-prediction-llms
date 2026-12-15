@@ -1,0 +1,314 @@
+{
+  "audit_version": "PHASE-L-STATISTICAL-VALIDATION-v1",
+  "audit_timestamp": "2026-10-11T18:58:25.639Z",
+  "data_provenance": {
+    "m1": {
+      "model_id_configured": "openai/gpt-oss-20b",
+      "model_id_manifest": "C:\\Users\\saksham\\Downloads\\kst\\data\\manifests\\groq_m1_pilot_frozen.json",
+      "models_returned": [
+        "openai/gpt-oss-20b"
+      ],
+      "total_calls": 200,
+      "valid_request_ids": 200,
+      "synthetic_flags": [
+        false
+      ]
+    },
+    "m2": {
+      "model_id_configured": "qwen/qwen3.8-27b",
+      "model_id_manifest": "C:\\Users\\saksham\\Downloads\\kst\\data\\manifests\\groq_m2_pilot_frozen.json",
+      "models_returned": [
+        "qwen/qwen3.8-27b"
+      ],
+      "total_calls": 200,
+      "valid_request_ids": 200,
+      "synthetic_flags": [
+        false
+      ]
+    }
+  },
+  "response_integrity_audit": {
+    "m1": {
+      "empty_responses": [
+        {
+          "target_id": "pilot-gsm8k-0002",
+          "output_tokens": 512,
+          "max_tokens": 512
+        },
+        {
+          "target_id": "pilot-gsm8k-0005",
+          "output_tokens": 512,
+          "max_tokens": 512
+        },
+        {
+          "target_id": "pilot-gsm8k-0014",
+          "output_tokens": 512,
+          "max_tokens": 512
+        },
+        {
+          "target_id": "pilot-gsm8k-0016",
+          "output_tokens": 512,
+          "max_tokens": 512
+        }
+      ],
+      "parse_errors": [],
+      "genuine_math_errors": [
+        {
+          "target_id": "pilot-gsm8k-0007",
+          "gold": "10/1",
+          "parsed": "5/1"
+        }
+      ]
+    },
+    "m2": {
+      "empty_responses": [],
+      "parse_errors": [],
+      "genuine_math_errors": [
+        {
+          "target_id": "pilot-gsm8k-0002",
+          "gold": "8/1",
+          "parsed": "2/1"
+        },
+        {
+          "target_id": "pilot-gsm8k-0005",
+          "gold": "3200/1",
+          "parsed": "30/1"
+        },
+        {
+          "target_id": "pilot-gsm8k-0008",
+          "gold": "16/1",
+          "parsed": "8/1"
+        }
+      ]
+    }
+  },
+  "dataset_summary": {
+    "unique_targets": 20,
+    "model_instances": 40,
+    "correct_count": 32,
+    "incorrect_count": 8,
+    "base_rate_error": 0.2
+  },
+  "feature_missingness": {
+    "label_incorrect": {
+      "missing_count": 0,
+      "missing_pct": "0.0%",
+      "available_count": 40
+    },
+    "confidence": {
+      "missing_count": 9,
+      "missing_pct": "22.5%",
+      "available_count": 31
+    },
+    "consistency": {
+      "missing_count": 0,
+      "missing_pct": "0.0%",
+      "available_count": 40
+    },
+    "uncertainty": {
+      "missing_count": 0,
+      "missing_pct": "0.0%",
+      "available_count": 40
+    },
+    "answer_entropy": {
+      "missing_count": 0,
+      "missing_pct": "0.0%",
+      "available_count": 40
+    },
+    "pps": {
+      "missing_count": 0,
+      "missing_pct": "0.0%",
+      "available_count": 40
+    },
+    "matched_control_score": {
+      "missing_count": 0,
+      "missing_pct": "0.0%",
+      "available_count": 40
+    },
+    "random_control_score": {
+      "missing_count": 4,
+      "missing_pct": "10.0%",
+      "available_count": 36
+    }
+  },
+  "conditional_feature_distributions": {
+    "Target Correct (n=32)": {
+      "pps": {
+        "n_available": 32,
+        "mean": 0.99,
+        "median": 1,
+        "std": 0.059,
+        "q25": 1,
+        "q75": 1,
+        "iqr": 0
+      },
+      "matched_control_score": {
+        "n_available": 32,
+        "mean": 1,
+        "median": 1,
+        "std": 0,
+        "q25": 1,
+        "q75": 1,
+        "iqr": 0
+      },
+      "confidence": {
+        "n_available": 30,
+        "mean": 1,
+        "median": 1,
+        "std": 0,
+        "q25": 1,
+        "q75": 1,
+        "iqr": 0
+      },
+      "consistency": {
+        "n_available": 32,
+        "mean": 0.961,
+        "median": 1,
+        "std": 0.129,
+        "q25": 1,
+        "q75": 1,
+        "iqr": 0
+      }
+    },
+    "Target Incorrect (n=8)": {
+      "pps": {
+        "n_available": 8,
+        "mean": 1,
+        "median": 1,
+        "std": 0,
+        "q25": 1,
+        "q75": 1,
+        "iqr": 0
+      },
+      "matched_control_score": {
+        "n_available": 8,
+        "mean": 1,
+        "median": 1,
+        "std": 0,
+        "q25": 1,
+        "q75": 1,
+        "iqr": 0
+      },
+      "confidence": {
+        "n_available": 1,
+        "mean": 1,
+        "median": 1,
+        "std": 0,
+        "q25": null,
+        "q75": null,
+        "iqr": null
+      },
+      "consistency": {
+        "n_available": 8,
+        "mean": 0.469,
+        "median": 0.5,
+        "std": 0.432,
+        "q25": 0,
+        "q75": 1,
+        "iqr": 1
+      }
+    }
+  },
+  "raw_feature_discrimination": {
+    "confidence_inverted": {
+      "AUROC": 0.9063,
+      "PR-AUC": 0.7056,
+      "PR-AUC Baseline": 0.2,
+      "PR-AUC Lift over Baseline": 0.5056,
+      "Brier": 0.0813,
+      "ECE": 0.0875
+    },
+    "consistency_inverted": {
+      "AUROC": 0.8457,
+      "PR-AUC": 0.6869,
+      "PR-AUC Baseline": 0.2,
+      "PR-AUC Lift over Baseline": 0.4869,
+      "Brier": 0.0906,
+      "ECE": 0.0625
+    },
+    "pps_inverted": {
+      "AUROC": 0.4844,
+      "PR-AUC": 0.2,
+      "PR-AUC Baseline": 0.2,
+      "PR-AUC Lift over Baseline": 0,
+      "Brier": 0.2028,
+      "ECE": 0.2083
+    },
+    "matched_control_inverted": {
+      "AUROC": 0.5,
+      "PR-AUC": 0.2,
+      "PR-AUC Baseline": 0.2,
+      "PR-AUC Lift over Baseline": 0,
+      "Brier": 0.2,
+      "ECE": 0.2
+    }
+  },
+  "cross_validated_models": {
+    "B_confidence": {
+      "n_evaluated": 40,
+      "AUROC": 0.8242,
+      "PR-AUC": 0.6056,
+      "Brier": 0.086,
+      "ECE": 0.14
+    },
+    "C_prerequisite": {
+      "n_evaluated": 40,
+      "AUROC": 0.1406,
+      "PR-AUC": 0.1679,
+      "Brier": 0.1712,
+      "ECE": 0.2223
+    },
+    "D_strong_baseline": {
+      "n_evaluated": 40,
+      "AUROC": 0.8457,
+      "PR-AUC": 0.7695,
+      "Brier": 0.0793,
+      "ECE": 0.0781
+    },
+    "E_all_plus_prerequisite": {
+      "n_evaluated": 40,
+      "AUROC": 0.8457,
+      "PR-AUC": 0.7636,
+      "Brier": 0.0794,
+      "ECE": 0.0786
+    },
+    "F_all_plus_matched_control": {
+      "n_evaluated": 40,
+      "AUROC": 0.8457,
+      "PR-AUC": 0.7695,
+      "Brier": 0.0793,
+      "ECE": 0.0781
+    }
+  },
+  "bootstrap_inference": {
+    "delta_PC": {
+      "observed": -0.005952380952381042,
+      "ci_95": [
+        -0.010582010582010692,
+        0
+      ],
+      "iterations_valid": 1999
+    },
+    "delta_ED": {
+      "observed": -0.005952380952381042,
+      "ci_95": [
+        -0.010582010582010692,
+        0
+      ],
+      "iterations_valid": 1999
+    }
+  },
+  "power_and_sample_size": {
+    "pilot_sample_size": 20,
+    "pilot_model_instances": 40,
+    "pilot_error_count": 8,
+    "pilot_power_assessment": "Severely underpowered (n=8 errors); point estimates have high variance and CIs span zero.",
+    "confirmatory_design": {
+      "target_error_count": 80,
+      "assumed_base_rate": 0.25,
+      "recommended_targets_per_model": 200,
+      "total_calls_required": 4000,
+      "multi_day_free_tier_budget_days": 5
+    }
+  }
+}

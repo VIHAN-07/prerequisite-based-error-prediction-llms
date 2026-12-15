@@ -1,0 +1,397 @@
+{
+  "status": "EXPLORATORY; conservative final-field scoring against unadjudicated benchmark gold",
+  "protocol": "revision-1",
+  "inputs": {
+    "data/reviewed_pilot.jsonl": "a1dfe38198df44f840e0b6261297c35ac1d0f2b32e533f8cbb4f71ee156f005e",
+    "data/raw/gsm8k_test.jsonl": "3730d312f6e3440559ace48831e51066acaca737f6eabec99bccb9e4b3c39d14",
+    "data/raw/svamp.json": "5be77703a6d891ae476d7c082787ad361392aa02453b132516cdd5f4e7934e3e",
+    "artifacts/groq_real_runs/pilot_m1_report.json": "7bfadb264ab62c78e235c571fe7cb919e6bc9a89d7dbe3518ee3ac44e794412a",
+    "artifacts/groq_real_runs/pilot_m2_report.json": "f8f383f9153fa67565136d0d34aa9286d3a1f90fdd599481be38fe25b9374986",
+    "artifacts/groq_real_runs/groq_real_analysis.json": "baeb7620209b1ba345f1021eff7f39cd71fd521d8bbc7f6fb17005ac39928c29",
+    "data/manifests/groq_m1_pilot_frozen.json": "8d3ea37d1ebf85647bc410be1aa63cb1e5110ce0af8cd6f88f57a2fd24b0cb5d",
+    "data/manifests/groq_m2_pilot_frozen.json": "b43e01cf14e3fb9f735ac7ba129e47ebaeed63cdbe01fb4440ac4ecfe2f5d6d3"
+  },
+  "counts": {
+    "unique_targets": 20,
+    "instances": 40,
+    "saved_calls": 400,
+    "unique_response_ids": 400,
+    "evaluable": 31,
+    "gold_disagreements": 1,
+    "taxonomy": {
+      "correct": 30,
+      "empty_at_token_cap": 4,
+      "mathematical_error": 1,
+      "no_final_at_token_cap": 5
+    },
+    "per_model": {
+      "openai/gpt-oss-20b": {
+        "correct": 15,
+        "empty_at_token_cap": 4,
+        "mathematical_error": 1
+      },
+      "qwen/qwen3.8-27b": {
+        "correct": 15,
+        "no_final_at_token_cap": 5
+      }
+    },
+    "original_groups": 10,
+    "gold_dispute_exclusion": {
+      "evaluable": 30,
+      "gold_disagreements": 0,
+      "discrimination": "UNDEFINED: single class"
+    }
+  },
+  "historical_counts_from_saved_parses": {
+    "correct": 32,
+    "mathematical_error": 4,
+    "empty": 4
+  },
+  "provenance": [
+    {
+      "key": "m1",
+      "configured": "openai/gpt-oss-20b",
+      "manifest": "openai/gpt-oss-20b",
+      "stored_response_models": {
+        "openai/gpt-oss-20b": 200
+      },
+      "calls": 200,
+      "unique_response_ids": 200,
+      "finish_reason_present": 0,
+      "dataset_hash_matches": true,
+      "report_manifest_hash_matches": true,
+      "limitation": "Normalized call records only; raw provider JSON, HTTP headers, immutable model revision and bill/retry ledger absent. Provider code allowed configured-model fallback when response model was absent; stored model strings are concordant but not independent authentication."
+    },
+    {
+      "key": "m2",
+      "configured": "qwen/qwen3.8-27b",
+      "manifest": "qwen/qwen3.8-27b",
+      "stored_response_models": {
+        "qwen/qwen3.8-27b": 200
+      },
+      "calls": 200,
+      "unique_response_ids": 200,
+      "finish_reason_present": 0,
+      "dataset_hash_matches": true,
+      "report_manifest_hash_matches": true,
+      "limitation": "Normalized call records only; raw provider JSON, HTTP headers, immutable model revision and bill/retry ledger absent. Provider code allowed configured-model fallback when response model was absent; stored model strings are concordant but not independent authentication."
+    }
+  ],
+  "source_checks": [
+    {
+      "id": "pilot-gsm8k-0001",
+      "source_id": "gsm8k-test-row-301",
+      "raw_question_matches": true,
+      "raw_gold_matches": true
+    },
+    {
+      "id": "pilot-gsm8k-0002",
+      "source_id": "gsm8k-test-row-302",
+      "raw_question_matches": true,
+      "raw_gold_matches": true
+    },
+    {
+      "id": "pilot-gsm8k-0003",
+      "source_id": "gsm8k-test-row-303",
+      "raw_question_matches": true,
+      "raw_gold_matches": true
+    },
+    {
+      "id": "pilot-gsm8k-0004",
+      "source_id": "gsm8k-test-row-304",
+      "raw_question_matches": true,
+      "raw_gold_matches": true
+    },
+    {
+      "id": "pilot-gsm8k-0005",
+      "source_id": "gsm8k-test-row-305",
+      "raw_question_matches": true,
+      "raw_gold_matches": true
+    },
+    {
+      "id": "pilot-gsm8k-0006",
+      "source_id": "gsm8k-test-row-306",
+      "raw_question_matches": true,
+      "raw_gold_matches": true
+    },
+    {
+      "id": "pilot-gsm8k-0007",
+      "source_id": "gsm8k-test-row-307",
+      "raw_question_matches": true,
+      "raw_gold_matches": true
+    },
+    {
+      "id": "pilot-gsm8k-0008",
+      "source_id": "gsm8k-test-row-308",
+      "raw_question_matches": true,
+      "raw_gold_matches": true
+    },
+    {
+      "id": "pilot-gsm8k-0009",
+      "source_id": "gsm8k-test-row-309",
+      "raw_question_matches": true,
+      "raw_gold_matches": true
+    },
+    {
+      "id": "pilot-gsm8k-0010",
+      "source_id": "gsm8k-test-row-310",
+      "raw_question_matches": true,
+      "raw_gold_matches": true
+    },
+    {
+      "id": "pilot-gsm8k-0011",
+      "source_id": "gsm8k-test-row-311",
+      "raw_question_matches": true,
+      "raw_gold_matches": true
+    },
+    {
+      "id": "pilot-gsm8k-0012",
+      "source_id": "gsm8k-test-row-312",
+      "raw_question_matches": true,
+      "raw_gold_matches": true
+    },
+    {
+      "id": "pilot-gsm8k-0013",
+      "source_id": "gsm8k-test-row-313",
+      "raw_question_matches": true,
+      "raw_gold_matches": true
+    },
+    {
+      "id": "pilot-gsm8k-0014",
+      "source_id": "gsm8k-test-row-314",
+      "raw_question_matches": true,
+      "raw_gold_matches": true
+    },
+    {
+      "id": "pilot-gsm8k-0015",
+      "source_id": "gsm8k-test-row-315",
+      "raw_question_matches": true,
+      "raw_gold_matches": true
+    },
+    {
+      "id": "pilot-gsm8k-0016",
+      "source_id": "gsm8k-test-row-316",
+      "raw_question_matches": true,
+      "raw_gold_matches": true
+    },
+    {
+      "id": "pilot-gsm8k-0017",
+      "source_id": "gsm8k-test-row-317",
+      "raw_question_matches": true,
+      "raw_gold_matches": true
+    },
+    {
+      "id": "pilot-gsm8k-0018",
+      "source_id": "gsm8k-test-row-318",
+      "raw_question_matches": true,
+      "raw_gold_matches": true
+    },
+    {
+      "id": "pilot-gsm8k-0019",
+      "source_id": "gsm8k-test-row-319",
+      "raw_question_matches": true,
+      "raw_gold_matches": true
+    },
+    {
+      "id": "pilot-gsm8k-0020",
+      "source_id": "gsm8k-test-row-320",
+      "raw_question_matches": true,
+      "raw_gold_matches": true
+    }
+  ],
+  "usage": {
+    "input": 40072,
+    "output": 79265,
+    "latency_ms": 248265,
+    "recorded_estimated_cost": 0
+  },
+  "feature_profiles": {
+    "correct": {
+      "pps": 0.9888888888888889,
+      "pps_valid": 1,
+      "control": 1,
+      "control_valid": 1,
+      "confidence": 1,
+      "consistency": 1,
+      "entropy": 0,
+      "valid_fraction": 0.9333333333333333
+    },
+    "mathematical_error": {
+      "pps": 1,
+      "pps_valid": 1,
+      "control": 1,
+      "control_valid": 1,
+      "confidence": 1,
+      "consistency": 1,
+      "entropy": 0,
+      "valid_fraction": 1
+    }
+  },
+  "model_specs": {
+    "U4": [
+      "confidence",
+      "consistency",
+      "entropy",
+      "valid_fraction"
+    ],
+    "U4_elementary": [
+      "confidence",
+      "consistency",
+      "entropy",
+      "valid_fraction",
+      "pps",
+      "pps_valid"
+    ],
+    "U4_legacy_control": [
+      "confidence",
+      "consistency",
+      "entropy",
+      "valid_fraction",
+      "control",
+      "control_valid"
+    ]
+  },
+  "metrics": {
+    "U4": {
+      "n": 31,
+      "errors": 1,
+      "ap": 0.03225806451612903,
+      "auroc": 0.016666666666666666,
+      "brier": 0.032446743957207404,
+      "ece": 0.0028280477461108053
+    },
+    "U4_elementary": {
+      "n": 31,
+      "errors": 1,
+      "ap": 0.03225806451612903,
+      "auroc": 0.016666666666666666,
+      "brier": 0.03246653478627205,
+      "ece": 0.0030971506925617023
+    },
+    "U4_legacy_control": {
+      "n": 31,
+      "errors": 1,
+      "ap": 0.03225806451612903,
+      "auroc": 0.016666666666666666,
+      "brier": 0.032446743957207404,
+      "ece": 0.0028280477461108053
+    }
+  },
+  "bootstrap": {
+    "elementary_minus_U4": {
+      "status": "conditional_on_fixed_predictions",
+      "observed": 0,
+      "ci": [
+        0,
+        0
+      ],
+      "interval_level": 0.95,
+      "iterations": 2000,
+      "valid": 1306,
+      "single_class": 694,
+      "cluster_key": "group",
+      "clusters": 10,
+      "seed": "pilot-v1",
+      "degenerate": true,
+      "training_variability_included": false
+    },
+    "elementary_minus_U4_target_cluster_sensitivity": {
+      "status": "conditional_on_fixed_predictions",
+      "observed": 0,
+      "ci": [
+        0,
+        0
+      ],
+      "interval_level": 0.95,
+      "iterations": 2000,
+      "valid": 1271,
+      "single_class": 729,
+      "cluster_key": "target_id",
+      "clusters": 18,
+      "seed": "pilot-v1",
+      "degenerate": true,
+      "training_variability_included": false
+    },
+    "elementary_minus_legacy_control": {
+      "status": "conditional_on_fixed_predictions",
+      "observed": 0,
+      "ci": [
+        0,
+        0
+      ],
+      "interval_level": 0.95,
+      "iterations": 2000,
+      "valid": 1306,
+      "single_class": 694,
+      "cluster_key": "group",
+      "clusters": 10,
+      "seed": "pilot-v1",
+      "degenerate": true,
+      "training_variability_included": false
+    },
+    "elementary_minus_legacy_control_target_cluster_sensitivity": {
+      "status": "conditional_on_fixed_predictions",
+      "observed": 0,
+      "ci": [
+        0,
+        0
+      ],
+      "interval_level": 0.95,
+      "iterations": 2000,
+      "valid": 1271,
+      "single_class": 729,
+      "cluster_key": "target_id",
+      "clusters": 18,
+      "seed": "pilot-v1",
+      "degenerate": true,
+      "training_variability_included": false
+    }
+  },
+  "historical_report_values": {
+    "target_field": "is_math_error",
+    "evaluable_n": 36,
+    "error_count": 4,
+    "base_rate": 0.1111111111111111,
+    "pr_auc_model_D": 0.4027777777777778,
+    "pr_auc_model_E": 0.4027777777777778,
+    "pr_auc_model_F": 0.4027777777777778,
+    "delta_ED": 0,
+    "delta_ED_ci_95": [
+      0,
+      0
+    ],
+    "delta_EF": 0,
+    "delta_EF_ci_95": [
+      0,
+      0
+    ],
+    "bootstrap_iterations": 2000
+  },
+  "historical_labels_with_repaired_training": {
+    "U4": {
+      "n": 36,
+      "errors": 4,
+      "ap": 0.4027777777777778,
+      "auroc": 0.6953125,
+      "brier": 0.07761595114197782,
+      "ece": 0.027874539850965024
+    },
+    "U4_elementary": {
+      "n": 36,
+      "errors": 4,
+      "ap": 0.4027777777777778,
+      "auroc": 0.6953125,
+      "brier": 0.0776972431198268,
+      "ece": 0.0281754429833396
+    },
+    "U4_legacy_control": {
+      "n": 36,
+      "errors": 4,
+      "ap": 0.4027777777777778,
+      "auroc": 0.6953125,
+      "brier": 0.07761595114197782,
+      "ece": 0.027874539850965024
+    }
+  },
+  "interpretation": "The old 4/36 count is reproducible from saved permissive parses, but does not verify four mathematical errors. Conservative scoring leaves one disputed gold disagreement. Excluding the ambiguous target leaves no observed gold disagreements; error-discrimination metrics are undefined. No conclusion about incremental utility or equivalence is supported."
+}

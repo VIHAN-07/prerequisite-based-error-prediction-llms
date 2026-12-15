@@ -1,0 +1,13 @@
+{
+  "kind": "local integrity snapshot; not a preregistration",
+  "files": {
+    "data/reviewed_pilot.jsonl": "a1dfe38198df44f840e0b6261297c35ac1d0f2b32e533f8cbb4f71ee156f005e",
+    "data/raw/gsm8k_test.jsonl": "3730d312f6e3440559ace48831e51066acaca737f6eabec99bccb9e4b3c39d14",
+    "data/raw/svamp.json": "5be77703a6d891ae476d7c082787ad361392aa02453b132516cdd5f4e7934e3e",
+    "artifacts/groq_real_runs/pilot_m1_report.json": "7bfadb264ab62c78e235c571fe7cb919e6bc9a89d7dbe3518ee3ac44e794412a",
+    "artifacts/groq_real_runs/pilot_m2_report.json": "f8f383f9153fa67565136d0d34aa9286d3a1f90fdd599481be38fe25b9374986",
+    "artifacts/groq_real_runs/groq_real_analysis.json": "baeb7620209b1ba345f1021eff7f39cd71fd521d8bbc7f6fb17005ac39928c29",
+    "data/manifests/groq_m1_pilot_frozen.json": "8d3ea37d1ebf85647bc410be1aa63cb1e5110ce0af8cd6f88f57a2fd24b0cb5d",
+    "data/manifests/groq_m2_pilot_frozen.json": "b43e01cf14e3fb9f735ac7ba129e47ebaeed63cdbe01fb4440ac4ecfe2f5d6d3"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "status": "COMPLETE_EXPLORATORY_PILOT_NOT_CONFIRMATORY",
+  "model": "phi-3-mini-4k-instruct",
+  "inputs": {
+    "probe_dir": "C:\\Users\\saksham\\Downloads\\OVERNIGHT\\final_be_testing\\kst\\research-revision\\runs\\v2-cf-phi-probes-20261029-235339",
+    "target_dir": "C:\\Users\\saksham\\Downloads\\OVERNIGHT\\final_be_testing\\kst\\research-revision\\runs\\v2-cf-phi-targets-20261029-235339",
+    "probe_terminal": 72,
+    "target_terminal": 36,
+    "unfinished_probe_requests": [],
+    "unfinished_target_requests": [],
+    "sha256_probes": "b4357fae7cd7f2f6b7187b0ee44f97edda5a21c34d499da73de2cada2040897c",
+    "sha256_targets": "614c01029c1b3e9b5c87771fa112f4f945f98e6359ce066c2af75a4cbc3022fa"
+  },
+  "n_targets": 12,
+  "paired_evaluable": 12,
+  "errors": 4,
+  "nonerrors": 8,
+  "positives_chosen_posthoc_phi_outcome": true,
+  "AUPRC_C": 0.5,
+  "AUPRC_F": 0.3333333333333333,
+  "delta_AP_C_minus_F": 0.16666666666666669,
+  "self_consistency_AP": 0.5,
+  "answer_entropy_AP": 0.5,
+  "paired_bootstrap_95_percentile_exploratory": [
+    0.08333333333333337,
+    0.8333333333333334
+  ],
+  "bootstrap_valid_draws": 1098,
+  "warnings": [
+    "These twelve target items were deliberately selected using earlier Phi results: post-selection development sample, not representative or confirmatory.",
+    "New C and F probes are AI-authored, not independently signed/route-verified, and are uncalibrated for difficulty.",
+    "Probe/target design is not budget-comparable with the original registered six-condition study; do not label this the full confirmatory experiment.",
+    "Missing responses or truncated answers are excluded from primary analysis, not counted as mathematical errors.",
+    "Target label is the first of three responses; self-consistency uses all three answers, including the first. Compare it only as exploratory descriptive baseline.",
+    "If any C/F score is constant, AP is reported null because there is no discrimination.",
+    "No confirmatory p-value, novelty guarantee or publication acceptance claim is warranted."
+  ],
+  "configuration": {
+    "model": "phi-3-mini-4k-instruct",
+    "temperature": 0,
+    "probe_context": "4096",
+    "target_context": "4096",
+    "probe_thinking": "OFF",
+    "target_thinking": "OFF",
+    "probe_quant": "Q4_K_M",
+    "target_quant": "Q4_K_M"
+  }
+}

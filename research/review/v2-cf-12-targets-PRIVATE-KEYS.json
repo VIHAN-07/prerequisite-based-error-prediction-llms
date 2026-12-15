@@ -1,0 +1,86 @@
+[
+  {
+    "target": "T001",
+    "target_id": "gsm8k-0877",
+    "gold": "41/1",
+    "reference_question_sha256": "a6271cebc1e2955a227c096707e4846d642eeb9a73a57c0d6da095b1d0ad5a07",
+    "source": "V2 user-adopted development adjudication, not independent new prospective confirmation"
+  },
+  {
+    "target": "T002",
+    "target_id": "gsm8k-1078",
+    "gold": "145/1",
+    "reference_question_sha256": "259a353192fcb98cb3cd298a540304596d48603db3aff3767a48920ae6dd2b93",
+    "source": "V2 user-adopted development adjudication, not independent new prospective confirmation"
+  },
+  {
+    "target": "T003",
+    "target_id": "gsm8k-0531",
+    "gold": "36/1",
+    "reference_question_sha256": "f1508e1a919ad33cd64998f854cbb2b614a76adffa54752aa33c1f3f713a5c72",
+    "source": "V2 user-adopted development adjudication, not independent new prospective confirmation"
+  },
+  {
+    "target": "T004",
+    "target_id": "gsm8k-0584",
+    "gold": "120/1",
+    "reference_question_sha256": "a5110dec78df5a43790370a1301e068a22b9f975e458095ea5a69e1994f2a066",
+    "source": "V2 user-adopted development adjudication, not independent new prospective confirmation"
+  },
+  {
+    "target": "T005",
+    "target_id": "gsm8k-0816",
+    "gold": "4/1",
+    "reference_question_sha256": "32471742ddca3b507babe53b4309e6ec21666d4e5bd7507892a8f064d17547da",
+    "source": "V2 user-adopted development adjudication, not independent new prospective confirmation"
+  },
+  {
+    "target": "T006",
+    "target_id": "gsm8k-0973",
+    "gold": "120/1",
+    "reference_question_sha256": "c06988738256b843433937203cfc753793ceb772c84b7d4f375871ceabf19413",
+    "source": "V2 user-adopted development adjudication, not independent new prospective confirmation"
+  },
+  {
+    "target": "T007",
+    "target_id": "gsm8k-0946",
+    "gold": "17/1",
+    "reference_question_sha256": "fb9167f06dd28b3091afa25209e78f28cfefabe1d9f0d4e96996fdd7e194f691",
+    "source": "V2 user-adopted development adjudication, not independent new prospective confirmation"
+  },
+  {
+    "target": "T008",
+    "target_id": "gsm8k-0988",
+    "gold": "3/1",
+    "reference_question_sha256": "5d192b58a021ed373d6a796f14820ba265cbf156a4ccc756eeb16a4e1c4f92c1",
+    "source": "V2 user-adopted development adjudication, not independent new prospective confirmation"
+  },
+  {
+    "target": "T009",
+    "target_id": "gsm8k-0667",
+    "gold": "120/1",
+    "reference_question_sha256": "477ccaf5ccaf202145cbe574456faf5de3dd15eaa57124ec964d4c1e6b74233b",
+    "source": "V2 user-adopted development adjudication, not independent new prospective confirmation"
+  },
+  {
+    "target": "T010",
+    "target_id": "gsm8k-0758",
+    "gold": "75/1",
+    "reference_question_sha256": "722e050a6bdcf5677d18fa1db91b4dff2577d0343289ec898580a2ec34df953e",
+    "source": "V2 user-adopted development adjudication, not independent new prospective confirmation"
+  },
+  {
+    "target": "T011",
+    "target_id": "gsm8k-0747",
+    "gold": "28/1",
+    "reference_question_sha256": "689d7d3ceac9fef27856fea705c949807fc3eab2ebbf53ebbd4ba53388b96668",
+    "source": "V2 user-adopted development adjudication, not independent new prospective confirmation"
+  },
+  {
+    "target": "T012",
+    "target_id": "gsm8k-0794",
+    "gold": "250/1",
+    "reference_question_sha256": "671b13da1e704fd7b06e776886e6003c3d1a24e1c9696e495f3a4e764695c087",
+    "source": "V2 user-adopted development adjudication, not independent new prospective confirmation"
+  }
+]

@@ -1,0 +1,194 @@
+{
+  "U4": [
+    {
+      "threshold": "Infinity",
+      "recall": 0,
+      "precision": 1,
+      "fpr": 0
+    },
+    {
+      "threshold": 0.038246144919070746,
+      "recall": 0,
+      "precision": 0,
+      "fpr": 0.4
+    },
+    {
+      "threshold": 0.03759978816680396,
+      "recall": 0,
+      "precision": 0,
+      "fpr": 0.4666666666666667
+    },
+    {
+      "threshold": 0.03680542351668194,
+      "recall": 0,
+      "precision": 0,
+      "fpr": 0.6666666666666666
+    },
+    {
+      "threshold": 0.03646091044892877,
+      "recall": 0,
+      "precision": 0,
+      "fpr": 0.7333333333333333
+    },
+    {
+      "threshold": 0.035470981205000765,
+      "recall": 0,
+      "precision": 0,
+      "fpr": 0.8666666666666667
+    },
+    {
+      "threshold": 0.03348494422229017,
+      "recall": 0,
+      "precision": 0,
+      "fpr": 0.9
+    },
+    {
+      "threshold": 0.026521010941408168,
+      "recall": 0,
+      "precision": 0,
+      "fpr": 0.9333333333333333
+    },
+    {
+      "threshold": 0.024538589451994195,
+      "recall": 0,
+      "precision": 0,
+      "fpr": 0.9666666666666667
+    },
+    {
+      "threshold": 0.016666666666666666,
+      "recall": 1,
+      "precision": 0.03225806451612903,
+      "fpr": 1
+    }
+  ],
+  "U4_elementary": [
+    {
+      "threshold": "Infinity",
+      "recall": 0,
+      "precision": 1,
+      "fpr": 0
+    },
+    {
+      "threshold": 0.038626084098248824,
+      "recall": 0,
+      "precision": 0,
+      "fpr": 0.26666666666666666
+    },
+    {
+      "threshold": 0.038246144919070746,
+      "recall": 0,
+      "precision": 0,
+      "fpr": 0.4
+    },
+    {
+      "threshold": 0.03795868859525116,
+      "recall": 0,
+      "precision": 0,
+      "fpr": 0.4666666666666667
+    },
+    {
+      "threshold": 0.037147526649673204,
+      "recall": 0,
+      "precision": 0,
+      "fpr": 0.6666666666666666
+    },
+    {
+      "threshold": 0.03679242207498789,
+      "recall": 0,
+      "precision": 0,
+      "fpr": 0.7333333333333333
+    },
+    {
+      "threshold": 0.03578020120611456,
+      "recall": 0,
+      "precision": 0,
+      "fpr": 0.8666666666666667
+    },
+    {
+      "threshold": 0.03377649735233851,
+      "recall": 0,
+      "precision": 0,
+      "fpr": 0.9
+    },
+    {
+      "threshold": 0.026706675493024818,
+      "recall": 0,
+      "precision": 0,
+      "fpr": 0.9333333333333333
+    },
+    {
+      "threshold": 0.0246937267654667,
+      "recall": 0,
+      "precision": 0,
+      "fpr": 0.9666666666666667
+    },
+    {
+      "threshold": 0.016666666666666666,
+      "recall": 1,
+      "precision": 0.03225806451612903,
+      "fpr": 1
+    }
+  ],
+  "U4_legacy_control": [
+    {
+      "threshold": "Infinity",
+      "recall": 0,
+      "precision": 1,
+      "fpr": 0
+    },
+    {
+      "threshold": 0.038246144919070746,
+      "recall": 0,
+      "precision": 0,
+      "fpr": 0.4
+    },
+    {
+      "threshold": 0.03759978816680396,
+      "recall": 0,
+      "precision": 0,
+      "fpr": 0.4666666666666667
+    },
+    {
+      "threshold": 0.03680542351668194,
+      "recall": 0,
+      "precision": 0,
+      "fpr": 0.6666666666666666
+    },
+    {
+      "threshold": 0.03646091044892877,
+      "recall": 0,
+      "precision": 0,
+      "fpr": 0.7333333333333333
+    },
+    {
+      "threshold": 0.035470981205000765,
+      "recall": 0,
+      "precision": 0,
+      "fpr": 0.8666666666666667
+    },
+    {
+      "threshold": 0.03348494422229017,
+      "recall": 0,
+      "precision": 0,
+      "fpr": 0.9
+    },
+    {
+      "threshold": 0.026521010941408168,
+      "recall": 0,
+      "precision": 0,
+      "fpr": 0.9333333333333333
+    },
+    {
+      "threshold": 0.024538589451994195,
+      "recall": 0,
+      "precision": 0,
+      "fpr": 0.9666666666666667
+    },
+    {
+      "threshold": 0.016666666666666666,
+      "recall": 1,
+      "precision": 0.03225806451612903,
+      "fpr": 1
+    }
+  ]
+}

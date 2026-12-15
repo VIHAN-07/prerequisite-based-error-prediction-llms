@@ -1,0 +1,11 @@
+{
+  "status": "PENDING",
+  "reviewer_ids": [],
+  "evidence_paths": [],
+  "approved_target_manifest_sha256": null,
+  "approved_calibration_manifest_sha256": null,
+  "source_verification": null,
+  "semantic_groups_validated": false,
+  "notes": "Only actual human reviewers may attest completed reviews. Schema checks are not review.",
+  "exposure_families_validated": false
+}

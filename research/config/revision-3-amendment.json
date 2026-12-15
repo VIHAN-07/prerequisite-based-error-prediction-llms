@@ -1,0 +1,10 @@
+{
+  "timestamp": "2026-10-20",
+  "old_protocol": "revision-2-near-miss-negative-control",
+  "new_protocol": "revision-3-feasibility-and-evidence-audit",
+  "old_final_target_count": 960,
+  "new_final_target_count": 480,
+  "status": "BEFORE FINAL DATA; NOT PUBLICLY REGISTERED",
+  "basis": "pool feasibility; not selected using held-out outcomes",
+  "limitation": "480 final targets \u00d7 2 models = 960 potential held-out instances. At 10% event rate and ICC .3, roughly \u00b10.138 half-width for recall, not AP power."
+}

@@ -1,0 +1,73 @@
+﻿target_id,target_number,probe_slot,proposed_arm,skill_tag,skill_description,exact_probe_question,gold_answer,route_necessity_or_exclusion_explanation,independent_reviewer_signoff,difficulty_pilot,status
+gsm8k-0877,T001,C1,C,percent_of_count,Compute a stated percent of a count,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-0877,T001,C2,C,point_weighting,Multiply an answered question count by points per question,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-0877,T001,C3,C,three_category_total,Combine three different weighted question sections,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-0877,T001,F1,F,median_test_score,Find the middle score in a sorted set,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-0877,T001,F2,F,score_range,Find maximum minus minimum score among students,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-0877,T001,F3,F,score_rank,Determine which student is in second place,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-1078,T002,C1,C,quarter_of_duration,Calculate a quarter of a train stop duration,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-1078,T002,C2,C,event_chain,Track arrival and departure times in chronological order,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-1078,T002,C3,C,elapsed_minutes,Sum consecutive waits and stop times,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-1078,T002,F1,F,average_wait,Find the mean of three train delays,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-1078,T002,F2,F,seconds_conversion,Convert an isolated delay from minutes to seconds,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-1078,T002,F3,F,timetable_sort,Sort trains by their carriage number,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-0531,T003,C1,C,remaining_week_count,Deduct exception weeks from total week count,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-0531,T003,C2,C,repeat_week_hours,Multiply normal weekly hours by number of normal weeks,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-0531,T003,C3,C,exception_hours_total,Add hours from normal and exceptional weeks,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-0531,T003,F1,F,weekly_median,Compute median exercise time across observed weeks,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-0531,T003,F2,F,workout_percent_change,Compute a percentage change in a weekly workout,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-0531,T003,F3,F,minute_conversion,Convert a standalone workout length into minutes,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-0584,T004,C1,C,dozen_units,Interpret a dozen as twelve items,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-0584,T004,C2,C,double_items,Compute twice a given number of items,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-0584,T004,C3,C,category_combine,Combine separate cup and dish counts,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-0584,T004,F1,F,unit_price,Calculate the cost of a cup at a stated price,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-0584,T004,F2,F,median_inventory,Find median dish inventory across stalls,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-0584,T004,F3,F,box_capacity,Round number of cups into shipping boxes,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-0816,T005,C1,C,ratio_equivalence,Map equal ingredient amounts to the same variable,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-0816,T005,C2,C,double_ratio,Apply a twice-as-much relationship between ingredient quantities,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-0816,T005,C3,C,solve_total_ratio,Use a fixed total to solve a proportional ingredient amount,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-0816,T005,F1,F,oz_to_grams,Convert an ounce quantity into grams,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-0816,T005,F2,F,bottle_capacity_rounding,Round jar volume to the nearest whole ounce,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-0816,T005,F3,F,batch_price,Calculate total ingredient cost from unit prices,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-0973,T006,C1,C,deduct_gifted_boxes,Subtract donated boxes from the initial box total,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-0973,T006,C2,C,fraction_remainder,Calculate fraction of oranges sold rather than kept,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-0973,T006,C3,C,boxes_to_oranges,Convert box count to orange count using contents per box,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-0973,T006,F1,F,orange_weight,Compute total weight from individual orange weights,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-0973,T006,F2,F,sale_revenue,Calculate market revenue using a known sale price,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-0973,T006,F3,F,shipping_crates,Compute how many crates are needed to transport oranges,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-0946,T007,C1,C,percent_distance,Compute a stated percentage of travel distance,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-0946,T007,C2,C,distance_speed_time,Calculate elapsed travel time from distance and speed,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-0946,T007,C3,C,rest_time,Add the specified rest and remaining travel durations,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-0946,T007,F1,F,mph_to_kph,Convert swimming speed from miles/hour to kilometers/hour,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-0946,T007,F2,F,pace_median,Find median speed over three training sessions,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-0946,T007,F3,F,lake_area,Calculate area of a rectangular lake,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-0988,T008,C1,C,soil_per_flower,Multiply flower counts by soil requirement per flower,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-0988,T008,C2,C,soil_used_total,Add the soil amounts consumed by multiple flower types,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-0988,T008,C3,C,soil_remaining,Subtract used soil from purchased soil,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-0988,T008,F1,F,flower_median_height,Find median flower height in a sample,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-0988,T008,F2,F,seed_probability,Compute probability a seed germinates,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-0988,T008,F3,F,pots_per_shelf,Compute number of shelves needed for a set of pots,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-0667,T009,C1,C,fraction_of_money,Calculate three-fourths of an amount,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-0667,T009,C2,C,relative_money,Compute someone’s money from another person’s money plus a difference,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-0667,T009,C3,C,equal_share,Add three amounts and divide equally among three people,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-0667,T009,F1,F,currency_exchange,Convert an amount in dollars to rupees,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-0667,T009,F2,F,interest_rate,Compute a simple interest amount for a deposit,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-0667,T009,F3,F,rank_by_money,Rank three balances from largest to smallest,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-0758,T010,C1,C,twice_count,Compute twice as many items as a given size,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-0758,T010,C2,C,difference_count,Find a quantity that is four fewer than another,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-0758,T010,C3,C,total_sizes,Add counts across all clothing sizes,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-0758,T010,F1,F,shirt_price_total,Find total invoice cost given a per-shirt price,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-0758,T010,F2,F,discount_percent,Compute a percent discount on a shirt price,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-0758,T010,F3,F,uniform_median,Find median shirt size number in a sample,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-0747,T011,C1,C,admission_by_group,Multiply adult and child counts by per-ticket fees,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-0747,T011,C2,C,two_park_totals,Calculate total admission cost of two parks,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-0747,T011,C3,C,savings_difference,Subtract the cheaper total cost from the other,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-0747,T011,F1,F,mean_ticket_price,Compute average adult ticket price across parks,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-0747,T011,F2,F,parking_time,Convert parking hours into minutes,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-0747,T011,F3,F,ticket_tax,Compute tax on a stated ticket price,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-0794,T012,C1,C,regular_hours_pay,Multiply normal hourly rate by normal work hours,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-0794,T012,C2,C,overtime_multiplier,Calculate 150 percent of a regular wage,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-0794,T012,C3,C,regular_plus_overtime,Combine wages for regular and extra hours,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-0794,T012,F1,F,annual_salary,Convert a monthly salary into an annual amount,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-0794,T012,F2,F,pay_median,Find the median weekly pay across three weeks,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED
+gsm8k-0794,T012,F3,F,tax_rate,Compute a flat income tax on a stated amount,,,,,NOT_MEASURED,BLOCKED_UNTIL_EXACT_TEXT_AND_KEY_APPROVED

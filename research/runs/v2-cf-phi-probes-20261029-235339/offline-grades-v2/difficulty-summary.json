@@ -1,0 +1,292 @@
+{
+  "kind": "DEVELOPMENT_ONLY_DIFFICULTY_SCREEN",
+  "model": "phi-3-mini-4k-instruct",
+  "question_sha256": "b4357fae7cd7f2f6b7187b0ee44f97edda5a21c34d499da73de2cada2040897c",
+  "run_identity": "0e63db25b3b803621b9066b0eaf8b0a3cf98c428e53ce33ed15908baab5ba38f",
+  "n_total": {
+    "total": 72,
+    "valid": 72,
+    "correct": 69,
+    "incorrect": 3,
+    "invalid": 0,
+    "not_run": 0,
+    "accuracy_among_valid": 0.9583333333333334
+  },
+  "by_arm": {
+    "C": {
+      "total": 36,
+      "valid": 36,
+      "correct": 35,
+      "incorrect": 1,
+      "invalid": 0,
+      "not_run": 0,
+      "accuracy_among_valid": 0.9722222222222222
+    },
+    "F": {
+      "total": 36,
+      "valid": 36,
+      "correct": 34,
+      "incorrect": 2,
+      "invalid": 0,
+      "not_run": 0,
+      "accuracy_among_valid": 0.9444444444444444
+    }
+  },
+  "by_target": [
+    {
+      "target": "T001",
+      "C": {
+        "total": 3,
+        "valid": 3,
+        "correct": 3,
+        "incorrect": 0,
+        "invalid": 0,
+        "not_run": 0,
+        "accuracy_among_valid": 1
+      },
+      "F": {
+        "total": 3,
+        "valid": 3,
+        "correct": 3,
+        "incorrect": 0,
+        "invalid": 0,
+        "not_run": 0,
+        "accuracy_among_valid": 1
+      }
+    },
+    {
+      "target": "T002",
+      "C": {
+        "total": 3,
+        "valid": 3,
+        "correct": 2,
+        "incorrect": 1,
+        "invalid": 0,
+        "not_run": 0,
+        "accuracy_among_valid": 0.6666666666666666
+      },
+      "F": {
+        "total": 3,
+        "valid": 3,
+        "correct": 3,
+        "incorrect": 0,
+        "invalid": 0,
+        "not_run": 0,
+        "accuracy_among_valid": 1
+      }
+    },
+    {
+      "target": "T003",
+      "C": {
+        "total": 3,
+        "valid": 3,
+        "correct": 3,
+        "incorrect": 0,
+        "invalid": 0,
+        "not_run": 0,
+        "accuracy_among_valid": 1
+      },
+      "F": {
+        "total": 3,
+        "valid": 3,
+        "correct": 3,
+        "incorrect": 0,
+        "invalid": 0,
+        "not_run": 0,
+        "accuracy_among_valid": 1
+      }
+    },
+    {
+      "target": "T004",
+      "C": {
+        "total": 3,
+        "valid": 3,
+        "correct": 3,
+        "incorrect": 0,
+        "invalid": 0,
+        "not_run": 0,
+        "accuracy_among_valid": 1
+      },
+      "F": {
+        "total": 3,
+        "valid": 3,
+        "correct": 3,
+        "incorrect": 0,
+        "invalid": 0,
+        "not_run": 0,
+        "accuracy_among_valid": 1
+      }
+    },
+    {
+      "target": "T005",
+      "C": {
+        "total": 3,
+        "valid": 3,
+        "correct": 3,
+        "incorrect": 0,
+        "invalid": 0,
+        "not_run": 0,
+        "accuracy_among_valid": 1
+      },
+      "F": {
+        "total": 3,
+        "valid": 3,
+        "correct": 3,
+        "incorrect": 0,
+        "invalid": 0,
+        "not_run": 0,
+        "accuracy_among_valid": 1
+      }
+    },
+    {
+      "target": "T006",
+      "C": {
+        "total": 3,
+        "valid": 3,
+        "correct": 3,
+        "incorrect": 0,
+        "invalid": 0,
+        "not_run": 0,
+        "accuracy_among_valid": 1
+      },
+      "F": {
+        "total": 3,
+        "valid": 3,
+        "correct": 2,
+        "incorrect": 1,
+        "invalid": 0,
+        "not_run": 0,
+        "accuracy_among_valid": 0.6666666666666666
+      }
+    },
+    {
+      "target": "T007",
+      "C": {
+        "total": 3,
+        "valid": 3,
+        "correct": 3,
+        "incorrect": 0,
+        "invalid": 0,
+        "not_run": 0,
+        "accuracy_among_valid": 1
+      },
+      "F": {
+        "total": 3,
+        "valid": 3,
+        "correct": 3,
+        "incorrect": 0,
+        "invalid": 0,
+        "not_run": 0,
+        "accuracy_among_valid": 1
+      }
+    },
+    {
+      "target": "T008",
+      "C": {
+        "total": 3,
+        "valid": 3,
+        "correct": 3,
+        "incorrect": 0,
+        "invalid": 0,
+        "not_run": 0,
+        "accuracy_among_valid": 1
+      },
+      "F": {
+        "total": 3,
+        "valid": 3,
+        "correct": 3,
+        "incorrect": 0,
+        "invalid": 0,
+        "not_run": 0,
+        "accuracy_among_valid": 1
+      }
+    },
+    {
+      "target": "T009",
+      "C": {
+        "total": 3,
+        "valid": 3,
+        "correct": 3,
+        "incorrect": 0,
+        "invalid": 0,
+        "not_run": 0,
+        "accuracy_among_valid": 1
+      },
+      "F": {
+        "total": 3,
+        "valid": 3,
+        "correct": 2,
+        "incorrect": 1,
+        "invalid": 0,
+        "not_run": 0,
+        "accuracy_among_valid": 0.6666666666666666
+      }
+    },
+    {
+      "target": "T010",
+      "C": {
+        "total": 3,
+        "valid": 3,
+        "correct": 3,
+        "incorrect": 0,
+        "invalid": 0,
+        "not_run": 0,
+        "accuracy_among_valid": 1
+      },
+      "F": {
+        "total": 3,
+        "valid": 3,
+        "correct": 3,
+        "incorrect": 0,
+        "invalid": 0,
+        "not_run": 0,
+        "accuracy_among_valid": 1
+      }
+    },
+    {
+      "target": "T011",
+      "C": {
+        "total": 3,
+        "valid": 3,
+        "correct": 3,
+        "incorrect": 0,
+        "invalid": 0,
+        "not_run": 0,
+        "accuracy_among_valid": 1
+      },
+      "F": {
+        "total": 3,
+        "valid": 3,
+        "correct": 3,
+        "incorrect": 0,
+        "invalid": 0,
+        "not_run": 0,
+        "accuracy_among_valid": 1
+      }
+    },
+    {
+      "target": "T012",
+      "C": {
+        "total": 3,
+        "valid": 3,
+        "correct": 3,
+        "incorrect": 0,
+        "invalid": 0,
+        "not_run": 0,
+        "accuracy_among_valid": 1
+      },
+      "F": {
+        "total": 3,
+        "valid": 3,
+        "correct": 3,
+        "incorrect": 0,
+        "invalid": 0,
+        "not_run": 0,
+        "accuracy_among_valid": 1
+      }
+    }
+  ],
+  "valid_fraction": 1,
+  "raw_C_minus_F_accuracy": 0.02777777777777779,
+  "warning": "Single-attempt model accuracies are NOT proof of matched difficulty, adequate power, independence, or construct validity. These 72 new candidate probe forms are not independently human-approved or empirically difficulty-matched. No C/F predictive hypothesis was tested."
+}

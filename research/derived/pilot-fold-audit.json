@@ -1,0 +1,1129 @@
+[
+  {
+    "group": "pilot-gsm8k-fam-easy-f0-0",
+    "name": "U4",
+    "test_n": 2,
+    "fields": [
+      "confidence",
+      "consistency",
+      "entropy",
+      "valid_fraction"
+    ],
+    "medians": [
+      1,
+      1,
+      0,
+      1
+    ],
+    "active": [
+      6
+    ],
+    "fallback": null,
+    "train_n": 29,
+    "train_errors": 1,
+    "means": [
+      0.9310344827586207
+    ],
+    "scales": [
+      0.19582442571725078
+    ],
+    "weights": [
+      0.09390935683539438
+    ],
+    "intercept": -3.3359980187501166,
+    "l2": 0.1,
+    "iterations": 4000
+  },
+  {
+    "group": "pilot-gsm8k-fam-easy-f0-0",
+    "name": "U4_elementary",
+    "test_n": 2,
+    "fields": [
+      "confidence",
+      "consistency",
+      "entropy",
+      "valid_fraction",
+      "pps",
+      "pps_valid"
+    ],
+    "medians": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "active": [
+      6,
+      8
+    ],
+    "fallback": null,
+    "train_n": 29,
+    "train_errors": 1,
+    "means": [
+      0.9310344827586207,
+      0.9885057471264368
+    ],
+    "scales": [
+      0.19582442571725078,
+      0.06082186921987565
+    ],
+    "weights": [
+      0.09455296198612613,
+      0.051455006258527426
+    ],
+    "intercept": -3.336948352772297,
+    "l2": 0.1,
+    "iterations": 4000
+  },
+  {
+    "group": "pilot-gsm8k-fam-easy-f0-0",
+    "name": "U4_legacy_control",
+    "test_n": 2,
+    "fields": [
+      "confidence",
+      "consistency",
+      "entropy",
+      "valid_fraction",
+      "control",
+      "control_valid"
+    ],
+    "medians": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "active": [
+      6
+    ],
+    "fallback": null,
+    "train_n": 29,
+    "train_errors": 1,
+    "means": [
+      0.9310344827586207
+    ],
+    "scales": [
+      0.19582442571725078
+    ],
+    "weights": [
+      0.09390935683539438
+    ],
+    "intercept": -3.3359980187501166,
+    "l2": 0.1,
+    "iterations": 4000
+  },
+  {
+    "group": "pilot-gsm8k-fam-easy-f1-0",
+    "name": "U4",
+    "test_n": 4,
+    "fields": [
+      "confidence",
+      "consistency",
+      "entropy",
+      "valid_fraction"
+    ],
+    "medians": [
+      1,
+      1,
+      0,
+      1
+    ],
+    "active": [
+      6
+    ],
+    "fallback": null,
+    "train_n": 27,
+    "train_errors": 1,
+    "means": [
+      0.9259259259259259
+    ],
+    "scales": [
+      0.20201318730806886
+    ],
+    "weights": [
+      0.10349667482034466
+    ],
+    "intercept": -3.262665879765051,
+    "l2": 0.1,
+    "iterations": 4000
+  },
+  {
+    "group": "pilot-gsm8k-fam-easy-f1-0",
+    "name": "U4_elementary",
+    "test_n": 4,
+    "fields": [
+      "confidence",
+      "consistency",
+      "entropy",
+      "valid_fraction",
+      "pps",
+      "pps_valid"
+    ],
+    "medians": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "active": [
+      6,
+      8
+    ],
+    "fallback": null,
+    "train_n": 27,
+    "train_errors": 1,
+    "means": [
+      0.9259259259259259,
+      0.9876543209876544
+    ],
+    "scales": [
+      0.20201318730806886,
+      0.06295085819250353
+    ],
+    "weights": [
+      0.10429453575191161,
+      0.05667909196039743
+    ],
+    "intercept": -3.263793963757321,
+    "l2": 0.1,
+    "iterations": 4000
+  },
+  {
+    "group": "pilot-gsm8k-fam-easy-f1-0",
+    "name": "U4_legacy_control",
+    "test_n": 4,
+    "fields": [
+      "confidence",
+      "consistency",
+      "entropy",
+      "valid_fraction",
+      "control",
+      "control_valid"
+    ],
+    "medians": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "active": [
+      6
+    ],
+    "fallback": null,
+    "train_n": 27,
+    "train_errors": 1,
+    "means": [
+      0.9259259259259259
+    ],
+    "scales": [
+      0.20201318730806886
+    ],
+    "weights": [
+      0.10349667482034466
+    ],
+    "intercept": -3.262665879765051,
+    "l2": 0.1,
+    "iterations": 4000
+  },
+  {
+    "group": "pilot-gsm8k-fam-easy-f2-0",
+    "name": "U4",
+    "test_n": 4,
+    "fields": [
+      "confidence",
+      "consistency",
+      "entropy",
+      "valid_fraction"
+    ],
+    "medians": [
+      1,
+      1,
+      0,
+      1
+    ],
+    "active": [
+      6
+    ],
+    "fallback": null,
+    "train_n": 27,
+    "train_errors": 1,
+    "means": [
+      0.9259259259259259
+    ],
+    "scales": [
+      0.20201318730806886
+    ],
+    "weights": [
+      0.10349667482034466
+    ],
+    "intercept": -3.262665879765051,
+    "l2": 0.1,
+    "iterations": 4000
+  },
+  {
+    "group": "pilot-gsm8k-fam-easy-f2-0",
+    "name": "U4_elementary",
+    "test_n": 4,
+    "fields": [
+      "confidence",
+      "consistency",
+      "entropy",
+      "valid_fraction",
+      "pps",
+      "pps_valid"
+    ],
+    "medians": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "active": [
+      6,
+      8
+    ],
+    "fallback": null,
+    "train_n": 27,
+    "train_errors": 1,
+    "means": [
+      0.9259259259259259,
+      0.9876543209876544
+    ],
+    "scales": [
+      0.20201318730806886,
+      0.06295085819250353
+    ],
+    "weights": [
+      0.10429453575191161,
+      0.05667909196039743
+    ],
+    "intercept": -3.263793963757321,
+    "l2": 0.1,
+    "iterations": 4000
+  },
+  {
+    "group": "pilot-gsm8k-fam-easy-f2-0",
+    "name": "U4_legacy_control",
+    "test_n": 4,
+    "fields": [
+      "confidence",
+      "consistency",
+      "entropy",
+      "valid_fraction",
+      "control",
+      "control_valid"
+    ],
+    "medians": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "active": [
+      6
+    ],
+    "fallback": null,
+    "train_n": 27,
+    "train_errors": 1,
+    "means": [
+      0.9259259259259259
+    ],
+    "scales": [
+      0.20201318730806886
+    ],
+    "weights": [
+      0.10349667482034466
+    ],
+    "intercept": -3.262665879765051,
+    "l2": 0.1,
+    "iterations": 4000
+  },
+  {
+    "group": "pilot-gsm8k-fam-hard-f0-3",
+    "name": "U4",
+    "test_n": 2,
+    "medians": [
+      1,
+      1,
+      0,
+      1
+    ],
+    "fields": [
+      "confidence",
+      "consistency",
+      "entropy",
+      "valid_fraction"
+    ],
+    "active": [
+      6
+    ],
+    "fallback": "training-only Jeffreys prior",
+    "train_n": 29,
+    "train_errors": 0
+  },
+  {
+    "group": "pilot-gsm8k-fam-hard-f0-3",
+    "name": "U4_elementary",
+    "test_n": 2,
+    "medians": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "fields": [
+      "confidence",
+      "consistency",
+      "entropy",
+      "valid_fraction",
+      "pps",
+      "pps_valid"
+    ],
+    "active": [
+      6,
+      8
+    ],
+    "fallback": "training-only Jeffreys prior",
+    "train_n": 29,
+    "train_errors": 0
+  },
+  {
+    "group": "pilot-gsm8k-fam-hard-f0-3",
+    "name": "U4_legacy_control",
+    "test_n": 2,
+    "medians": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "fields": [
+      "confidence",
+      "consistency",
+      "entropy",
+      "valid_fraction",
+      "control",
+      "control_valid"
+    ],
+    "active": [
+      6
+    ],
+    "fallback": "training-only Jeffreys prior",
+    "train_n": 29,
+    "train_errors": 0
+  },
+  {
+    "group": "pilot-gsm8k-fam-hard-f1-3",
+    "name": "U4",
+    "test_n": 3,
+    "fields": [
+      "confidence",
+      "consistency",
+      "entropy",
+      "valid_fraction"
+    ],
+    "medians": [
+      1,
+      1,
+      0,
+      1
+    ],
+    "active": [
+      6
+    ],
+    "fallback": null,
+    "train_n": 28,
+    "train_errors": 1,
+    "means": [
+      0.9285714285714286
+    ],
+    "scales": [
+      0.19884872724392927
+    ],
+    "weights": [
+      0.09850423134946844
+    ],
+    "intercept": -3.2999939957696305,
+    "l2": 0.1,
+    "iterations": 4000
+  },
+  {
+    "group": "pilot-gsm8k-fam-hard-f1-3",
+    "name": "U4_elementary",
+    "test_n": 3,
+    "fields": [
+      "confidence",
+      "consistency",
+      "entropy",
+      "valid_fraction",
+      "pps",
+      "pps_valid"
+    ],
+    "medians": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "active": [
+      6,
+      8
+    ],
+    "fallback": null,
+    "train_n": 28,
+    "train_errors": 1,
+    "means": [
+      0.9285714285714286,
+      0.9880952380952381
+    ],
+    "scales": [
+      0.19884872724392927,
+      0.061858957413174195
+    ],
+    "weights": [
+      0.09921950819405148,
+      0.053958622708873895
+    ],
+    "intercept": -3.301028054907791,
+    "l2": 0.1,
+    "iterations": 4000
+  },
+  {
+    "group": "pilot-gsm8k-fam-hard-f1-3",
+    "name": "U4_legacy_control",
+    "test_n": 3,
+    "fields": [
+      "confidence",
+      "consistency",
+      "entropy",
+      "valid_fraction",
+      "control",
+      "control_valid"
+    ],
+    "medians": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "active": [
+      6
+    ],
+    "fallback": null,
+    "train_n": 28,
+    "train_errors": 1,
+    "means": [
+      0.9285714285714286
+    ],
+    "scales": [
+      0.19884872724392927
+    ],
+    "weights": [
+      0.09850423134946844
+    ],
+    "intercept": -3.2999939957696305,
+    "l2": 0.1,
+    "iterations": 4000
+  },
+  {
+    "group": "pilot-gsm8k-fam-medium-f0-1",
+    "name": "U4",
+    "test_n": 4,
+    "fields": [
+      "confidence",
+      "consistency",
+      "entropy",
+      "valid_fraction"
+    ],
+    "medians": [
+      1,
+      1,
+      0,
+      1
+    ],
+    "active": [
+      6
+    ],
+    "fallback": null,
+    "train_n": 27,
+    "train_errors": 1,
+    "means": [
+      0.9629629629629629
+    ],
+    "scales": [
+      0.14756830972693719
+    ],
+    "weights": [
+      0.07093254265960214
+    ],
+    "intercept": -3.2602347825173603,
+    "l2": 0.1,
+    "iterations": 4000
+  },
+  {
+    "group": "pilot-gsm8k-fam-medium-f0-1",
+    "name": "U4_elementary",
+    "test_n": 4,
+    "fields": [
+      "confidence",
+      "consistency",
+      "entropy",
+      "valid_fraction",
+      "pps",
+      "pps_valid"
+    ],
+    "medians": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "active": [
+      6,
+      8
+    ],
+    "fallback": null,
+    "train_n": 27,
+    "train_errors": 1,
+    "means": [
+      0.9629629629629629,
+      0.9876543209876544
+    ],
+    "scales": [
+      0.14756830972693719,
+      0.06295085819250353
+    ],
+    "weights": [
+      0.07146496762945365,
+      0.05591063260850556
+    ],
+    "intercept": -3.2614603875650077,
+    "l2": 0.1,
+    "iterations": 4000
+  },
+  {
+    "group": "pilot-gsm8k-fam-medium-f0-1",
+    "name": "U4_legacy_control",
+    "test_n": 4,
+    "fields": [
+      "confidence",
+      "consistency",
+      "entropy",
+      "valid_fraction",
+      "control",
+      "control_valid"
+    ],
+    "medians": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "active": [
+      6
+    ],
+    "fallback": null,
+    "train_n": 27,
+    "train_errors": 1,
+    "means": [
+      0.9629629629629629
+    ],
+    "scales": [
+      0.14756830972693719
+    ],
+    "weights": [
+      0.07093254265960214
+    ],
+    "intercept": -3.2602347825173603,
+    "l2": 0.1,
+    "iterations": 4000
+  },
+  {
+    "group": "pilot-gsm8k-fam-medium-f0-2",
+    "name": "U4",
+    "test_n": 2,
+    "fields": [
+      "confidence",
+      "consistency",
+      "entropy",
+      "valid_fraction"
+    ],
+    "medians": [
+      1,
+      1,
+      0,
+      1
+    ],
+    "active": [
+      6
+    ],
+    "fallback": null,
+    "train_n": 29,
+    "train_errors": 1,
+    "means": [
+      0.9310344827586207
+    ],
+    "scales": [
+      0.19582442571725078
+    ],
+    "weights": [
+      0.09390935683539438
+    ],
+    "intercept": -3.3359980187501166,
+    "l2": 0.1,
+    "iterations": 4000
+  },
+  {
+    "group": "pilot-gsm8k-fam-medium-f0-2",
+    "name": "U4_elementary",
+    "test_n": 2,
+    "fields": [
+      "confidence",
+      "consistency",
+      "entropy",
+      "valid_fraction",
+      "pps",
+      "pps_valid"
+    ],
+    "medians": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "active": [
+      6,
+      8
+    ],
+    "fallback": null,
+    "train_n": 29,
+    "train_errors": 1,
+    "means": [
+      0.9310344827586207,
+      0.9885057471264368
+    ],
+    "scales": [
+      0.19582442571725078,
+      0.06082186921987565
+    ],
+    "weights": [
+      0.09455296198612613,
+      0.051455006258527426
+    ],
+    "intercept": -3.336948352772297,
+    "l2": 0.1,
+    "iterations": 4000
+  },
+  {
+    "group": "pilot-gsm8k-fam-medium-f0-2",
+    "name": "U4_legacy_control",
+    "test_n": 2,
+    "fields": [
+      "confidence",
+      "consistency",
+      "entropy",
+      "valid_fraction",
+      "control",
+      "control_valid"
+    ],
+    "medians": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "active": [
+      6
+    ],
+    "fallback": null,
+    "train_n": 29,
+    "train_errors": 1,
+    "means": [
+      0.9310344827586207
+    ],
+    "scales": [
+      0.19582442571725078
+    ],
+    "weights": [
+      0.09390935683539438
+    ],
+    "intercept": -3.3359980187501166,
+    "l2": 0.1,
+    "iterations": 4000
+  },
+  {
+    "group": "pilot-gsm8k-fam-medium-f1-1",
+    "name": "U4",
+    "test_n": 3,
+    "fields": [
+      "confidence",
+      "consistency",
+      "entropy",
+      "valid_fraction"
+    ],
+    "medians": [
+      1,
+      1,
+      0,
+      1
+    ],
+    "active": [
+      6
+    ],
+    "fallback": null,
+    "train_n": 28,
+    "train_errors": 1,
+    "means": [
+      0.9553571428571429
+    ],
+    "scales": [
+      0.15020182001125645
+    ],
+    "weights": [
+      0.08176813353277426
+    ],
+    "intercept": -3.2986753723656337,
+    "l2": 0.1,
+    "iterations": 4000
+  },
+  {
+    "group": "pilot-gsm8k-fam-medium-f1-1",
+    "name": "U4_elementary",
+    "test_n": 3,
+    "fields": [
+      "confidence",
+      "consistency",
+      "entropy",
+      "valid_fraction",
+      "pps",
+      "pps_valid"
+    ],
+    "medians": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "active": [
+      6,
+      8
+    ],
+    "fallback": null,
+    "train_n": 28,
+    "train_errors": 1,
+    "means": [
+      0.9553571428571429,
+      0.9880952380952381
+    ],
+    "scales": [
+      0.15020182001125645,
+      0.061858957413174195
+    ],
+    "weights": [
+      0.08235571276973468,
+      0.05355195228102974
+    ],
+    "intercept": -3.2997608127737776,
+    "l2": 0.1,
+    "iterations": 4000
+  },
+  {
+    "group": "pilot-gsm8k-fam-medium-f1-1",
+    "name": "U4_legacy_control",
+    "test_n": 3,
+    "fields": [
+      "confidence",
+      "consistency",
+      "entropy",
+      "valid_fraction",
+      "control",
+      "control_valid"
+    ],
+    "medians": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "active": [
+      6
+    ],
+    "fallback": null,
+    "train_n": 28,
+    "train_errors": 1,
+    "means": [
+      0.9553571428571429
+    ],
+    "scales": [
+      0.15020182001125645
+    ],
+    "weights": [
+      0.08176813353277426
+    ],
+    "intercept": -3.2986753723656337,
+    "l2": 0.1,
+    "iterations": 4000
+  },
+  {
+    "group": "pilot-gsm8k-fam-medium-f1-2",
+    "name": "U4",
+    "test_n": 3,
+    "fields": [
+      "confidence",
+      "consistency",
+      "entropy",
+      "valid_fraction"
+    ],
+    "medians": [
+      1,
+      1,
+      0,
+      1
+    ],
+    "active": [
+      6
+    ],
+    "fallback": null,
+    "train_n": 28,
+    "train_errors": 1,
+    "means": [
+      0.9285714285714286
+    ],
+    "scales": [
+      0.19884872724392927
+    ],
+    "weights": [
+      0.09850423134946844
+    ],
+    "intercept": -3.2999939957696305,
+    "l2": 0.1,
+    "iterations": 4000
+  },
+  {
+    "group": "pilot-gsm8k-fam-medium-f1-2",
+    "name": "U4_elementary",
+    "test_n": 3,
+    "fields": [
+      "confidence",
+      "consistency",
+      "entropy",
+      "valid_fraction",
+      "pps",
+      "pps_valid"
+    ],
+    "medians": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "active": [
+      6,
+      8
+    ],
+    "fallback": null,
+    "train_n": 28,
+    "train_errors": 1,
+    "means": [
+      0.9285714285714286,
+      0.9880952380952381
+    ],
+    "scales": [
+      0.19884872724392927,
+      0.061858957413174195
+    ],
+    "weights": [
+      0.09921950819405148,
+      0.053958622708873895
+    ],
+    "intercept": -3.301028054907791,
+    "l2": 0.1,
+    "iterations": 4000
+  },
+  {
+    "group": "pilot-gsm8k-fam-medium-f1-2",
+    "name": "U4_legacy_control",
+    "test_n": 3,
+    "fields": [
+      "confidence",
+      "consistency",
+      "entropy",
+      "valid_fraction",
+      "control",
+      "control_valid"
+    ],
+    "medians": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "active": [
+      6
+    ],
+    "fallback": null,
+    "train_n": 28,
+    "train_errors": 1,
+    "means": [
+      0.9285714285714286
+    ],
+    "scales": [
+      0.19884872724392927
+    ],
+    "weights": [
+      0.09850423134946844
+    ],
+    "intercept": -3.2999939957696305,
+    "l2": 0.1,
+    "iterations": 4000
+  },
+  {
+    "group": "pilot-gsm8k-fam-medium-f2-1",
+    "name": "U4",
+    "test_n": 4,
+    "fields": [
+      "confidence",
+      "consistency",
+      "entropy",
+      "valid_fraction"
+    ],
+    "medians": [
+      1,
+      1,
+      0,
+      1
+    ],
+    "active": [
+      6
+    ],
+    "fallback": null,
+    "train_n": 27,
+    "train_errors": 1,
+    "means": [
+      0.9259259259259259
+    ],
+    "scales": [
+      0.20201318730806886
+    ],
+    "weights": [
+      0.10349667482034466
+    ],
+    "intercept": -3.262665879765051,
+    "l2": 0.1,
+    "iterations": 4000
+  },
+  {
+    "group": "pilot-gsm8k-fam-medium-f2-1",
+    "name": "U4_elementary",
+    "test_n": 4,
+    "fields": [
+      "confidence",
+      "consistency",
+      "entropy",
+      "valid_fraction",
+      "pps",
+      "pps_valid"
+    ],
+    "medians": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "active": [
+      6
+    ],
+    "fallback": null,
+    "train_n": 27,
+    "train_errors": 1,
+    "means": [
+      0.9259259259259259
+    ],
+    "scales": [
+      0.20201318730806886
+    ],
+    "weights": [
+      0.10349667482034466
+    ],
+    "intercept": -3.262665879765051,
+    "l2": 0.1,
+    "iterations": 4000
+  },
+  {
+    "group": "pilot-gsm8k-fam-medium-f2-1",
+    "name": "U4_legacy_control",
+    "test_n": 4,
+    "fields": [
+      "confidence",
+      "consistency",
+      "entropy",
+      "valid_fraction",
+      "control",
+      "control_valid"
+    ],
+    "medians": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "active": [
+      6
+    ],
+    "fallback": null,
+    "train_n": 27,
+    "train_errors": 1,
+    "means": [
+      0.9259259259259259
+    ],
+    "scales": [
+      0.20201318730806886
+    ],
+    "weights": [
+      0.10349667482034466
+    ],
+    "intercept": -3.262665879765051,
+    "l2": 0.1,
+    "iterations": 4000
+  }
+]

@@ -1,0 +1,13 @@
+target,target_id,target_gold,C_correct,F_correct,C_valid,F_valid,C_status,F_status,target_R1,target_R2,target_R3,target_r1_answer,target_error,target_modal_agreement,target_entropy,complete_for_primary
+"T001","gsm8k-0877","41","3","3","true","true","CORRECT;CORRECT;CORRECT","CORRECT;CORRECT;CORRECT","INCORRECT","INCORRECT","INCORRECT","29","1","1","0","true"
+"T002","gsm8k-1078","145","2","3","true","true","CORRECT;INCORRECT;CORRECT","CORRECT;CORRECT;CORRECT","INCORRECT","INCORRECT","INCORRECT","135","1","0.6666666666666666","0.579380164285695","true"
+"T003","gsm8k-0531","36","3","3","true","true","CORRECT;CORRECT;CORRECT","CORRECT;CORRECT;CORRECT","INCORRECT","INCORRECT","INCORRECT","40","1","1","0","true"
+"T004","gsm8k-0584","120","3","3","true","true","CORRECT;CORRECT;CORRECT","CORRECT;CORRECT;CORRECT","INCORRECT","INCORRECT","INCORRECT","126","1","1","0","true"
+"T005","gsm8k-0816","4","3","3","true","true","CORRECT;CORRECT;CORRECT","CORRECT;CORRECT;CORRECT","CORRECT","CORRECT","CORRECT","4","0","1","0","true"
+"T006","gsm8k-0973","120","3","2","true","true","CORRECT;CORRECT;CORRECT","CORRECT;CORRECT;INCORRECT","CORRECT","CORRECT","CORRECT","120","0","1","0","true"
+"T007","gsm8k-0946","17","3","3","true","true","CORRECT;CORRECT;CORRECT","CORRECT;CORRECT;CORRECT","CORRECT","CORRECT","CORRECT","17","0","1","0","true"
+"T008","gsm8k-0988","3","3","3","true","true","CORRECT;CORRECT;CORRECT","CORRECT;CORRECT;CORRECT","CORRECT","CORRECT","CORRECT","3","0","1","0","true"
+"T009","gsm8k-0667","120","3","2","true","true","CORRECT;CORRECT;CORRECT","INCORRECT;CORRECT;CORRECT","CORRECT","CORRECT","CORRECT","120","0","1","0","true"
+"T010","gsm8k-0758","75","3","3","true","true","CORRECT;CORRECT;CORRECT","CORRECT;CORRECT;CORRECT","CORRECT","CORRECT","CORRECT","75","0","1","0","true"
+"T011","gsm8k-0747","28","3","3","true","true","CORRECT;CORRECT;CORRECT","CORRECT;CORRECT;CORRECT","CORRECT","CORRECT","CORRECT","28","0","1","0","true"
+"T012","gsm8k-0794","250","3","3","true","true","CORRECT;CORRECT;CORRECT","CORRECT;CORRECT;CORRECT","CORRECT","CORRECT","CORRECT","250","0","1","0","true"

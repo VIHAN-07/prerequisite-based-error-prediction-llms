@@ -1,0 +1,3282 @@
+[
+  {
+    "target_id": "pilot-gsm8k-0001",
+    "model": "openai/gpt-oss-20b",
+    "prerequisite": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "84/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "120/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "28/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    },
+    "control": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "24/5"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "28/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "18/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    }
+  },
+  {
+    "target_id": "pilot-gsm8k-0002",
+    "model": "openai/gpt-oss-20b",
+    "prerequisite": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "45/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "154/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "9/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    },
+    "control": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "18/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "127/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "55/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    }
+  },
+  {
+    "target_id": "pilot-gsm8k-0003",
+    "model": "openai/gpt-oss-20b",
+    "prerequisite": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "52/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "14/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "10/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    },
+    "control": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "83/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "105/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "153/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    }
+  },
+  {
+    "target_id": "pilot-gsm8k-0004",
+    "model": "openai/gpt-oss-20b",
+    "prerequisite": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "120/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "20/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "144/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    },
+    "control": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "32/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "11/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "16/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    }
+  },
+  {
+    "target_id": "pilot-gsm8k-0005",
+    "model": "openai/gpt-oss-20b",
+    "prerequisite": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "62/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "35/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "150/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    },
+    "control": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "28/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "61/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "18/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    }
+  },
+  {
+    "target_id": "pilot-gsm8k-0006",
+    "model": "openai/gpt-oss-20b",
+    "prerequisite": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "46/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "105/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "105/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    },
+    "control": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "33/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "68/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "23/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    }
+  },
+  {
+    "target_id": "pilot-gsm8k-0007",
+    "model": "openai/gpt-oss-20b",
+    "prerequisite": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "38/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "55/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "7/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    },
+    "control": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "40/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "33/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "17/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    }
+  },
+  {
+    "target_id": "pilot-gsm8k-0008",
+    "model": "openai/gpt-oss-20b",
+    "prerequisite": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "180/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "15/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "7/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    },
+    "control": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "11/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "54/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "38/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    }
+  },
+  {
+    "target_id": "pilot-gsm8k-0009",
+    "model": "openai/gpt-oss-20b",
+    "prerequisite": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "99/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "53/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "128/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    },
+    "control": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "22/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "17/5"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "6/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    }
+  },
+  {
+    "target_id": "pilot-gsm8k-0010",
+    "model": "openai/gpt-oss-20b",
+    "prerequisite": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "113/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "64/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "192/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    },
+    "control": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "85/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "35/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "70/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    }
+  },
+  {
+    "target_id": "pilot-gsm8k-0011",
+    "model": "openai/gpt-oss-20b",
+    "prerequisite": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "78/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "24/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "48/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    },
+    "control": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "14/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "100/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "54/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    }
+  },
+  {
+    "target_id": "pilot-gsm8k-0012",
+    "model": "openai/gpt-oss-20b",
+    "prerequisite": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "77/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "51/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "48/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    },
+    "control": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "17/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "15/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "25/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    }
+  },
+  {
+    "target_id": "pilot-gsm8k-0013",
+    "model": "openai/gpt-oss-20b",
+    "prerequisite": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "94/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "49/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "22/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    },
+    "control": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "18/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "30/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "27/5"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    }
+  },
+  {
+    "target_id": "pilot-gsm8k-0014",
+    "model": "openai/gpt-oss-20b",
+    "prerequisite": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "34/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "120/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "15/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    },
+    "control": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "72/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "24/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "19/5"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    }
+  },
+  {
+    "target_id": "pilot-gsm8k-0015",
+    "model": "openai/gpt-oss-20b",
+    "prerequisite": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "42/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "140/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "14/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    },
+    "control": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "90/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "30/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "22/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    }
+  },
+  {
+    "target_id": "pilot-gsm8k-0016",
+    "model": "openai/gpt-oss-20b",
+    "prerequisite": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "109/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "63/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "112/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    },
+    "control": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "18/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "10/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "40/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    }
+  },
+  {
+    "target_id": "pilot-gsm8k-0017",
+    "model": "openai/gpt-oss-20b",
+    "prerequisite": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "125/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "41/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "120/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    },
+    "control": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "40/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "25/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "15/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    }
+  },
+  {
+    "target_id": "pilot-gsm8k-0018",
+    "model": "openai/gpt-oss-20b",
+    "prerequisite": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "96/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "300/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "21/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    },
+    "control": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "19/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "15/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "30/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    }
+  },
+  {
+    "target_id": "pilot-gsm8k-0019",
+    "model": "openai/gpt-oss-20b",
+    "prerequisite": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "96/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "140/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "12/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    },
+    "control": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "360/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "54/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "20/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    }
+  },
+  {
+    "target_id": "pilot-gsm8k-0020",
+    "model": "openai/gpt-oss-20b",
+    "prerequisite": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "47/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "44/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "119/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    },
+    "control": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "39/10"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "15/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "30/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    }
+  },
+  {
+    "target_id": "pilot-gsm8k-0001",
+    "model": "qwen/qwen3.8-27b",
+    "prerequisite": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "84/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "120/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "28/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    },
+    "control": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "24/5"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "28/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "18/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    }
+  },
+  {
+    "target_id": "pilot-gsm8k-0002",
+    "model": "qwen/qwen3.8-27b",
+    "prerequisite": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "45/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "154/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "9/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    },
+    "control": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "18/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "127/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "55/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    }
+  },
+  {
+    "target_id": "pilot-gsm8k-0003",
+    "model": "qwen/qwen3.8-27b",
+    "prerequisite": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "52/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "14/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "10/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    },
+    "control": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "83/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "105/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "153/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    }
+  },
+  {
+    "target_id": "pilot-gsm8k-0004",
+    "model": "qwen/qwen3.8-27b",
+    "prerequisite": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "120/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "20/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "144/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    },
+    "control": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "32/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "11/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "16/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    }
+  },
+  {
+    "target_id": "pilot-gsm8k-0005",
+    "model": "qwen/qwen3.8-27b",
+    "prerequisite": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "62/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "35/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "150/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    },
+    "control": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "28/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "61/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "18/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    }
+  },
+  {
+    "target_id": "pilot-gsm8k-0006",
+    "model": "qwen/qwen3.8-27b",
+    "prerequisite": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "46/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "105/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "105/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    },
+    "control": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "33/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "68/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "23/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    }
+  },
+  {
+    "target_id": "pilot-gsm8k-0007",
+    "model": "qwen/qwen3.8-27b",
+    "prerequisite": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "38/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "55/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "7/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    },
+    "control": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "40/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "33/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "17/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    }
+  },
+  {
+    "target_id": "pilot-gsm8k-0008",
+    "model": "qwen/qwen3.8-27b",
+    "prerequisite": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "180/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "15/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "7/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    },
+    "control": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "11/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "54/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "38/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    }
+  },
+  {
+    "target_id": "pilot-gsm8k-0009",
+    "model": "qwen/qwen3.8-27b",
+    "prerequisite": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "99/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "53/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "128/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    },
+    "control": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "22/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "17/5"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "6/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    }
+  },
+  {
+    "target_id": "pilot-gsm8k-0010",
+    "model": "qwen/qwen3.8-27b",
+    "prerequisite": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "113/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "64/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "192/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    },
+    "control": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "85/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "35/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "70/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    }
+  },
+  {
+    "target_id": "pilot-gsm8k-0011",
+    "model": "qwen/qwen3.8-27b",
+    "prerequisite": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "78/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "24/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "48/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    },
+    "control": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "14/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "100/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "54/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    }
+  },
+  {
+    "target_id": "pilot-gsm8k-0012",
+    "model": "qwen/qwen3.8-27b",
+    "prerequisite": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "77/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "51/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "48/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    },
+    "control": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "17/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "15/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "25/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    }
+  },
+  {
+    "target_id": "pilot-gsm8k-0013",
+    "model": "qwen/qwen3.8-27b",
+    "prerequisite": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "94/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "49/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "22/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    },
+    "control": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "18/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "30/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "27/5"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    }
+  },
+  {
+    "target_id": "pilot-gsm8k-0014",
+    "model": "qwen/qwen3.8-27b",
+    "prerequisite": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "34/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "120/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "15/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    },
+    "control": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "72/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "24/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "19/5"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    }
+  },
+  {
+    "target_id": "pilot-gsm8k-0015",
+    "model": "qwen/qwen3.8-27b",
+    "prerequisite": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "42/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "140/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "14/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    },
+    "control": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "90/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "30/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "22/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    }
+  },
+  {
+    "target_id": "pilot-gsm8k-0016",
+    "model": "qwen/qwen3.8-27b",
+    "prerequisite": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "109/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "63/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "112/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    },
+    "control": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "18/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "10/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "40/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    }
+  },
+  {
+    "target_id": "pilot-gsm8k-0017",
+    "model": "qwen/qwen3.8-27b",
+    "prerequisite": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "125/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "41/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "120/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    },
+    "control": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "40/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "25/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "15/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    }
+  },
+  {
+    "target_id": "pilot-gsm8k-0018",
+    "model": "qwen/qwen3.8-27b",
+    "prerequisite": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "96/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "300/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "21/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    },
+    "control": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "19/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "15/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "30/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    }
+  },
+  {
+    "target_id": "pilot-gsm8k-0019",
+    "model": "qwen/qwen3.8-27b",
+    "prerequisite": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "96/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "140/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "12/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    },
+    "control": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "360/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "54/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "20/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    }
+  },
+  {
+    "target_id": "pilot-gsm8k-0020",
+    "model": "qwen/qwen3.8-27b",
+    "prerequisite": {
+      "pass": 0.6666666666666666,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "mathematical_error",
+          "evaluable": true,
+          "label": 1,
+          "parsed": {
+            "status": "parsed",
+            "value": "37/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "44/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "119/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    },
+    "control": {
+      "pass": 1,
+      "valid_fraction": 1,
+      "outcomes": [
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "39/10"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "15/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        },
+        {
+          "taxonomy": "correct",
+          "evaluable": true,
+          "label": 0,
+          "parsed": {
+            "status": "parsed",
+            "value": "30/1"
+          },
+          "finish_reason_recorded": false,
+          "at_token_cap": false
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "status": "CANDIDATE POOL ONLY; exact exposure exclusions in derived/cohort-feasibility.json; semantic review pending",
+  "seed": 20261020,
+  "counts": {
+    "GSM8K": 1279,
+    "SVAMP": 960,
+    "calibration": 2700
+  },
+  "sources": {
+    "data/raw/gsm8k_test.jsonl": "3730d312f6e3440559ace48831e51066acaca737f6eabec99bccb9e4b3c39d14",
+    "data/raw/svamp.json": "5be77703a6d891ae476d7c082787ad361392aa02453b132516cdd5f4e7934e3e"
+  },
+  "target_pool_sha256": "68da7794610fd0774e95f72ae4e5edde884482d66ddf5b4fc496548878c1ca4e",
+  "calibration_pool_sha256": "68b805bb44d123a260776854764808f68e423bd7d15049c6bdbaa519ae125df6",
+  "planned_targets": {
+    "development_fit": 200,
+    "development_threshold": 100,
+    "test": 480,
+    "transfer": 200
+  },
+  "blocking_dependencies": [
+    "Actual gold/semantic-family/prerequisite/control reviews",
+    "Measured development-only probe difficulty",
+    "Final group-preserving split and code freeze",
+    "Explicit live API authorization",
+    "Independently justify near-miss F skills and review exact F forms before collection"
+  ],
+  "protocol_version": "revision-4-integrity-and-feasibility-2026-10-21"
+}

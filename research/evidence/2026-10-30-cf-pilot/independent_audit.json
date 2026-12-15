@@ -1,0 +1,447 @@
+{
+  "phi": {
+    "probe_count": 72,
+    "target_count": 36,
+    "probe_correct": 69,
+    "C_correct": 35,
+    "F_correct": 34,
+    "errors": 4,
+    "AP_C": 0.5,
+    "AP_F": 0.3333333333333333,
+    "delta": 0.16666666666666669,
+    "per": [
+      {
+        "target": "T001",
+        "source": "gsm8k-0877",
+        "answer": 29.0,
+        "gold": 41.0,
+        "err": 1,
+        "C": 3,
+        "F": 3,
+        "agreement": 1.0
+      },
+      {
+        "target": "T002",
+        "source": "gsm8k-1078",
+        "answer": 135.0,
+        "gold": 145.0,
+        "err": 1,
+        "C": 2,
+        "F": 3,
+        "agreement": 0.6666666666666666
+      },
+      {
+        "target": "T003",
+        "source": "gsm8k-0531",
+        "answer": 40.0,
+        "gold": 36.0,
+        "err": 1,
+        "C": 3,
+        "F": 3,
+        "agreement": 1.0
+      },
+      {
+        "target": "T004",
+        "source": "gsm8k-0584",
+        "answer": 126.0,
+        "gold": 120.0,
+        "err": 1,
+        "C": 3,
+        "F": 3,
+        "agreement": 1.0
+      },
+      {
+        "target": "T005",
+        "source": "gsm8k-0816",
+        "answer": 4.0,
+        "gold": 4.0,
+        "err": 0,
+        "C": 3,
+        "F": 3,
+        "agreement": 1.0
+      },
+      {
+        "target": "T006",
+        "source": "gsm8k-0973",
+        "answer": 120.0,
+        "gold": 120.0,
+        "err": 0,
+        "C": 3,
+        "F": 2,
+        "agreement": 1.0
+      },
+      {
+        "target": "T007",
+        "source": "gsm8k-0946",
+        "answer": 17.0,
+        "gold": 17.0,
+        "err": 0,
+        "C": 3,
+        "F": 3,
+        "agreement": 1.0
+      },
+      {
+        "target": "T008",
+        "source": "gsm8k-0988",
+        "answer": 3.0,
+        "gold": 3.0,
+        "err": 0,
+        "C": 3,
+        "F": 3,
+        "agreement": 1.0
+      },
+      {
+        "target": "T009",
+        "source": "gsm8k-0667",
+        "answer": 120.0,
+        "gold": 120.0,
+        "err": 0,
+        "C": 3,
+        "F": 2,
+        "agreement": 1.0
+      },
+      {
+        "target": "T010",
+        "source": "gsm8k-0758",
+        "answer": 75.0,
+        "gold": 75.0,
+        "err": 0,
+        "C": 3,
+        "F": 3,
+        "agreement": 1.0
+      },
+      {
+        "target": "T011",
+        "source": "gsm8k-0747",
+        "answer": 28.0,
+        "gold": 28.0,
+        "err": 0,
+        "C": 3,
+        "F": 3,
+        "agreement": 1.0
+      },
+      {
+        "target": "T012",
+        "source": "gsm8k-0794",
+        "answer": 250.0,
+        "gold": 250.0,
+        "err": 0,
+        "C": 3,
+        "F": 3,
+        "agreement": 1.0
+      }
+    ],
+    "probe_wrong": [
+      {
+        "id": "P008",
+        "target": "T002",
+        "arm": "C",
+        "gold": "51",
+        "answer": 8.0,
+        "question": "Train A arrives at minute 14 and stays 11 minutes. Train B arrives 17 minutes after A leaves and stays 9 minutes. At what minute does train B leave?",
+        "text": " To find when Train B leaves, we first need to determine when Train A finishes its stay.\n\nTrain A arrives at minute 14 and stays for 11 minutes:\n14 + 11 = 25 (Train A finishes at minute 25)\n\nTrain B arrives 17 minutes after Train A leaves, so we subtract 17 from the finishing time of Train A to find when Train B starts.\n\n25 - 17 = 8\n\nTrain B stays for 9 minutes:\n8 + 9 = 17 (Train B finishes at minute 17)\n\nHowever, since we're asked for the time Train B leaves, not when it finishes, the answer is simply the start time of Train B.\n\nFinal answer: 8"
+      },
+      {
+        "id": "P036",
+        "target": "T006",
+        "arm": "F",
+        "gold": "10",
+        "answer": 10.36,
+        "question": "A truck must carry 238 oranges in crates that hold at most 25 oranges each. What is the minimum number of crates?",
+        "text": " To find the minimum number of crates needed to transport 238 oranges with a maximum capacity of 25 oranges per crate, we divide and round up since any remainder would require an additional crate:\n\nFinal answer: 10.36 (rounded up to 11)."
+      },
+      {
+        "id": "P052",
+        "target": "T009",
+        "arm": "F",
+        "gold": "2324",
+        "answer": 2364.0,
+        "question": "Use an exchange rate of 83 rupees per dollar. How many rupees are 28 dollars?",
+        "text": " To find out how many rupees are equivalent to 28 dollars using an exchange rate of 83 rupees per dollar, we multiply the number of dollars by the exchange rate:\n\nFinal answer: 2364."
+      }
+    ],
+    "target_wrong": [
+      {
+        "target": "T001",
+        "target_id": "gsm8k-0877",
+        "gold": "41/1",
+        "answers": [
+          29.0,
+          29.0,
+          29.0
+        ],
+        "correct": [
+          false,
+          false,
+          false
+        ],
+        "question": "Amy is taking a history test. She correctly answers 80% of the multiple-choice questions, 90% of the true/false questions, and 60% of the long-answer questions. The multiple-choice and true/false questions are worth 1 point each, and the long answer questions are worth 5 points each. How many points does Amy score if there are 10 multiple-choice questions, 20 true/false questions, and 5 long answer questions?",
+        "text": " First, let's calculate how many points Amy gets from each type of question:\n\nMultiple-choice questions: 80% of 10 = (80/100) * 10 = 8 points.\nTrue/false questions: 90% of 20 = (90/100) * 20 = 18 points.\nLong-answer questions: 60% of 5 = (60/100) * 5 = 3 points.\n\nNow, let's add up the total points Amy scores:\n\nTotal points = Points from multiple-choice + Points from true/false + Points from long-answer\nTotal points = 8 + 18 + 3 = 29\n\nFinal answer: 29."
+      },
+      {
+        "target": "T002",
+        "target_id": "gsm8k-1078",
+        "gold": "145/1",
+        "answers": [
+          135.0,
+          125.0,
+          135.0
+        ],
+        "correct": [
+          false,
+          false,
+          false
+        ],
+        "question": "Paul is at a train station and is waiting for his train. He isn't sure how long he needs to wait, but he knows that the fourth train scheduled to arrive at the station is the one he needs to get on. The first train is scheduled to arrive in 10 minutes, and this train will stay in the station for 20 minutes. The second train is to arrive half an hour after the first train leaves the station, and this second train will stay in the station for a quarter of the amount of time that the first train stayed in the station. The third train is to arrive an hour after the second train leaves the station, and this third train is to leave the station immediately after it arrives.  The fourth train will arrive 20 minutes after the third train leaves, and this is the train Paul will board.  In total, how long, in minutes, will Paul wait for his train?",
+        "text": " Let's break down the timeline:\n\n1. First train arrives at 0 minutes, stays for 20 minutes (leaving at 20 minutes).\n2. Second train arrives half an hour after first train leaves, which is 30 + 20 = 50 minutes. It stays for a quarter of the time the first train stayed, so it stays for 20/4 = 5 minutes (leaving at 55 minutes).\n3. Third train arrives an hour after second train leaves, which is 60 + 55 = 115 minutes. It leaves immediately upon arrival, so Paul can't board this train.\n4. Fourth train arrives 20 minutes after third train leaves, which is 115 + 20 = 135 minutes.\n\nSince the fourth train is the one Paul needs to get on and it arrives at 135 minutes, that's how long he will wait in total.\n\nFinal answer: 135"
+      },
+      {
+        "target": "T003",
+        "target_id": "gsm8k-0531",
+        "gold": "36/1",
+        "answers": [
+          40.0,
+          40.0,
+          40.0
+        ],
+        "correct": [
+          false,
+          false,
+          false
+        ],
+        "question": "After tracking his workout routine for 8 weeks, Josh discovered that he had spent 4 hours working out every week except on some occasions. At one point, he spent 5 hours each for two consecutive weeks. Another time, he spent 6 hours in one week. What is the total number of hours he has spent working out across the 8 weeks?",
+        "text": " Josh worked out for 4 hours a week for 6 weeks (since there were some weeks where he didn't work out). So that's 4 * 6 = 24 hours.\nFor two consecutive weeks, he worked out for 5 hours each week, so that's 5 * 2 = 10 hours.\nIn one week, he worked out for 6 hours.\nAdding all these together: 24 + 10 + 6 = 40 hours.\nFinal answer: 40"
+      },
+      {
+        "target": "T004",
+        "target_id": "gsm8k-0584",
+        "gold": "120/1",
+        "answers": [
+          126.0,
+          126.0,
+          126.0
+        ],
+        "correct": [
+          false,
+          false,
+          false
+        ],
+        "question": "Judy bought a dozen cups and twice as many dishes as cups to take to the church's charity event. At the event, she found out that her friend had brought 40 cups and 20 more dishes than she had brought. What's the total number of utensils brought by the two?",
+        "text": " Judy bought a dozen (12) cups and twice as many dishes as cups, so she bought 12 * 2 = 24 dishes.\nHer friend brought 40 cups and 20 more dishes than Judy, which means her friend brought 24 + 20 = 44 dishes.\nThe total number of utensils brought by the two is 12 (Judy's cups) + 24 (Judy's dishes) + 40 (friend's cups) + 44 (friend's dishes) = 126.\nFinal answer: 126."
+      }
+    ],
+    "complete": true,
+    "probe_mean_seconds": 1.29,
+    "target_mean_seconds": 3.86
+  },
+  "qwen": {
+    "probe_count": 72,
+    "target_count": 36,
+    "probe_correct": 71,
+    "C_correct": 35,
+    "F_correct": 36,
+    "errors": 0,
+    "AP_C": null,
+    "AP_F": null,
+    "delta": null,
+    "per": [
+      {
+        "target": "T001",
+        "source": "gsm8k-0877",
+        "answer": 41.0,
+        "gold": 41.0,
+        "err": 0,
+        "C": 3,
+        "F": 3,
+        "agreement": 1.0
+      },
+      {
+        "target": "T002",
+        "source": "gsm8k-1078",
+        "answer": 145.0,
+        "gold": 145.0,
+        "err": 0,
+        "C": 3,
+        "F": 3,
+        "agreement": 1.0
+      },
+      {
+        "target": "T003",
+        "source": "gsm8k-0531",
+        "answer": 36.0,
+        "gold": 36.0,
+        "err": 0,
+        "C": 3,
+        "F": 3,
+        "agreement": 1.0
+      },
+      {
+        "target": "T004",
+        "source": "gsm8k-0584",
+        "answer": 120.0,
+        "gold": 120.0,
+        "err": 0,
+        "C": 2,
+        "F": 3,
+        "agreement": 1.0
+      },
+      {
+        "target": "T005",
+        "source": "gsm8k-0816",
+        "answer": 4.0,
+        "gold": 4.0,
+        "err": 0,
+        "C": 3,
+        "F": 3,
+        "agreement": 1.0
+      },
+      {
+        "target": "T006",
+        "source": "gsm8k-0973",
+        "answer": 120.0,
+        "gold": 120.0,
+        "err": 0,
+        "C": 3,
+        "F": 3,
+        "agreement": 1.0
+      },
+      {
+        "target": "T007",
+        "source": "gsm8k-0946",
+        "answer": 17.0,
+        "gold": 17.0,
+        "err": 0,
+        "C": 3,
+        "F": 3,
+        "agreement": 1.0
+      },
+      {
+        "target": "T008",
+        "source": "gsm8k-0988",
+        "answer": 3.0,
+        "gold": 3.0,
+        "err": 0,
+        "C": 3,
+        "F": 3,
+        "agreement": 1.0
+      },
+      {
+        "target": "T009",
+        "source": "gsm8k-0667",
+        "answer": 120.0,
+        "gold": 120.0,
+        "err": 0,
+        "C": 3,
+        "F": 3,
+        "agreement": 1.0
+      },
+      {
+        "target": "T010",
+        "source": "gsm8k-0758",
+        "answer": 75.0,
+        "gold": 75.0,
+        "err": 0,
+        "C": 3,
+        "F": 3,
+        "agreement": 1.0
+      },
+      {
+        "target": "T011",
+        "source": "gsm8k-0747",
+        "answer": 28.0,
+        "gold": 28.0,
+        "err": 0,
+        "C": 3,
+        "F": 3,
+        "agreement": 1.0
+      },
+      {
+        "target": "T012",
+        "source": "gsm8k-0794",
+        "answer": 250.0,
+        "gold": 250.0,
+        "err": 0,
+        "C": 3,
+        "F": 3,
+        "agreement": 1.0
+      }
+    ],
+    "probe_wrong": [
+      {
+        "id": "P021",
+        "target": "T004",
+        "arm": "C",
+        "gold": "213",
+        "answer": 44.0,
+        "question": "A charity table contains 76 cups, 93 dishes, and 44 spoons. How many utensils are there altogether?",
+        "text": "Final answer: 44"
+      }
+    ],
+    "target_wrong": [],
+    "complete": true,
+    "probe_mean_seconds": 8.99,
+    "target_mean_seconds": 18.87
+  },
+  "leave_one_out_phi": [
+    {
+      "without": "T001",
+      "AP_C": 0.5151515151515151,
+      "AP_F": 0.27272727272727276
+    },
+    {
+      "without": "T002",
+      "AP_C": null,
+      "AP_F": 0.27272727272727276
+    },
+    {
+      "without": "T003",
+      "AP_C": 0.5151515151515151,
+      "AP_F": 0.27272727272727276
+    },
+    {
+      "without": "T004",
+      "AP_C": 0.5151515151515151,
+      "AP_F": 0.27272727272727276
+    },
+    {
+      "without": "T005",
+      "AP_C": 0.5227272727272727,
+      "AP_F": 0.36363636363636365
+    },
+    {
+      "without": "T006",
+      "AP_C": 0.5227272727272727,
+      "AP_F": 0.36363636363636365
+    },
+    {
+      "without": "T007",
+      "AP_C": 0.5227272727272727,
+      "AP_F": 0.36363636363636365
+    },
+    {
+      "without": "T008",
+      "AP_C": 0.5227272727272727,
+      "AP_F": 0.36363636363636365
+    },
+    {
+      "without": "T009",
+      "AP_C": 0.5227272727272727,
+      "AP_F": 0.36363636363636365
+    },
+    {
+      "without": "T010",
+      "AP_C": 0.5227272727272727,
+      "AP_F": 0.36363636363636365
+    },
+    {
+      "without": "T011",
+      "AP_C": 0.5227272727272727,
+      "AP_F": 0.36363636363636365
+    },
+    {
+      "without": "T012",
+      "AP_C": 0.5227272727272727,
+      "AP_F": 0.36363636363636365
+    }
+  ]
+}

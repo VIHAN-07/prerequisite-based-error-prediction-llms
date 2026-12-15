@@ -1,0 +1,127 @@
+{
+  "protocol_version": "revision-4-integrity-and-feasibility-2026-10-21",
+  "status": "UNREGISTERED PRE-TEST AMENDMENT; human review, measured calibration and confirmatory outcomes PENDING",
+  "seed": 20261020,
+  "models": [
+    {
+      "id": "openai/gpt-oss-20b",
+      "input_per_million": 0.075,
+      "output_per_million": 0.3,
+      "reasoning_effort": "medium"
+    },
+    {
+      "id": "qwen/qwen3.8-27b",
+      "input_per_million": 0.8,
+      "output_per_million": 4.0,
+      "reasoning_effort": "none"
+    }
+  ],
+  "pricing": {
+    "currency": "USD",
+    "checked_on": "2026-10-21",
+    "source": "https://console.groq.com/docs/models",
+    "caveat": "Public standard rates, not measured bills. Verify again before authorizing; Qwen is listed as preview."
+  },
+  "base_url": "https://api.groq.com/openai/v1",
+  "decoding": {
+    "temperature": 0.7,
+    "top_p": 1,
+    "seed": 20261020,
+    "target_max_tokens": 4096,
+    "probe_max_tokens": 2048,
+    "seed_policy": "SHA256(base_seed:logical_job_id) modulo 2147483647; stable retries, different target sample seeds"
+  },
+  "execution": {
+    "min_interval_ms": 1200,
+    "tokens_per_minute": 20000,
+    "max_retries": 2,
+    "timeout_ms": 60000
+  },
+  "planned_targets": {
+    "development_fit": 200,
+    "development_threshold": 100,
+    "test": 480,
+    "transfer": 200
+  },
+  "calibration": {
+    "forms_per_skill_level": 30,
+    "validation_forms_per_skill_level": 30,
+    "levels": [
+      0,
+      1,
+      2
+    ],
+    "minimum_valid_per_model": 25,
+    "pass_rate_min": 0.35,
+    "pass_rate_max": 0.85,
+    "max_match_gap": 0.1,
+    "validation_max_match_gap": 0.15,
+    "length_ratio_min": 0.8,
+    "length_ratio_max": 1.25,
+    "skills": [
+      "addition",
+      "subtraction",
+      "multiplication",
+      "division",
+      "fraction",
+      "decimal",
+      "percentage",
+      "unit_rate",
+      "ratio",
+      "unit_conversion",
+      "equation",
+      "comparison",
+      "money",
+      "time",
+      "multi_step"
+    ],
+    "level0_candidate_range": 120
+  },
+  "analysis": {
+    "primary": "AP(C)-AP(F)",
+    "confirmatory_contrasts": [
+      [
+        "C",
+        "F"
+      ],
+      [
+        "C",
+        "D"
+      ],
+      [
+        "C",
+        "E"
+      ]
+    ],
+    "family_alpha": 0.05,
+    "bootstrap_iterations": 10000,
+    "l2": 0.1,
+    "iterations": 4000,
+    "development_max_false_alarm_rate": 0.1,
+    "minimum_test_errors_for_inference": 30,
+    "minimum_error_clusters_for_inference": 20
+  },
+  "expected_tokens": {
+    "target_input": 180,
+    "target_output": 700,
+    "probe_input": 110,
+    "probe_output": 250,
+    "retry_allowance_fraction": 0.1
+  },
+  "human_time": {
+    "target_review_minutes_per_reviewer": 12,
+    "reviewers": 2,
+    "adjudication_fraction": 0.2,
+    "adjudication_minutes": 10,
+    "illustrative_hourly_usd": 25
+  },
+  "sampling_amendment": {
+    "date": "2026-10-20",
+    "status": "CONDITIONAL, NOT PREREGISTERED",
+    "reason": "1,260/1,279 GSM8K demands 98.5% selection success; strict near-miss and semantic-family review is not feasible to assume. A smaller illustrative final cohort uses 780/1,279 = 61.0% before grouping, still requires measured feasibility.",
+    "previous_test_targets": 960,
+    "current_test_targets": 480,
+    "stop_rule": "No confirmatory final inference until measured eligible groups support all disjoint cohorts, preregistration is complete, and prospective precision is accepted by investigators.",
+    "adaptive_final_test_increase_forbidden": true
+  }
+}

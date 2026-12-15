@@ -1,0 +1,26 @@
+[
+  {
+    "source": "https://raw.githubusercontent.com/openai/grade-school-math/master/grade_school_math/data/test.jsonl",
+    "checked_on": "2026-10-21",
+    "etag": "W/\"0dee14744e391ace6fea7fffea7831dea588379c1156e7c8813d82383c9f3e30\"",
+    "upstream_sha256": "3730d312f6e3440559ace48831e51066acaca737f6eabec99bccb9e4b3c39d14",
+    "local_sha256": "3730d312f6e3440559ace48831e51066acaca737f6eabec99bccb9e4b3c39d14",
+    "byte_identical": true,
+    "records_identical": true,
+    "upstream_records": 1319,
+    "local_records": 1319,
+    "limitation": "Read-only comparison with current official branch; no original download receipt or commit is claimed"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/arkilpatel/SVAMP/main/SVAMP.json",
+    "checked_on": "2026-10-21",
+    "etag": "W/\"186f00e8de8d0c0aac57b36c479317f75364cfb1fbca12485ef5fd23d649f044\"",
+    "upstream_sha256": "5be77703a6d891ae476d7c082787ad361392aa02453b132516cdd5f4e7934e3e",
+    "local_sha256": "5be77703a6d891ae476d7c082787ad361392aa02453b132516cdd5f4e7934e3e",
+    "byte_identical": true,
+    "records_identical": true,
+    "upstream_records": 1000,
+    "local_records": 1000,
+    "limitation": "Read-only comparison with current official branch; no original download receipt or commit is claimed"
+  }
+]

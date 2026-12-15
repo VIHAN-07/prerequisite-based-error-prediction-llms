@@ -1,0 +1,72 @@
+{"id": "P001", "question": "Of 260 multiple-choice questions, 35% were answered correctly. How many were correct?"}
+{"id": "P002", "question": "Twenty-seven students each earned 8 points on a quiz. How many points did they earn altogether?"}
+{"id": "P003", "question": "A pupil earns 36 points in one section, 47 in a second, and 58 in a third. What is the total score?"}
+{"id": "P004", "question": "Seven students score 42, 18, 75, 27, 66, 51, and 36 points. What is the median score?"}
+{"id": "P005", "question": "A quiz group scores 38, 92, 57, 74 and 49 points. What is the range of their scores?"}
+{"id": "P006", "question": "Four students have scores A=85, B=96, C=91, D=74. What score belongs to the student in second place?"}
+{"id": "P007", "question": "A train stops for 76 minutes. How many minutes is one quarter of its stop?"}
+{"id": "P008", "question": "Train A arrives at minute 14 and stays 11 minutes. Train B arrives 17 minutes after A leaves and stays 9 minutes. At what minute does train B leave?"}
+{"id": "P009", "question": "A passenger waits 28 minutes, rides 43 minutes, changes trains for 12 minutes, and rides 35 more minutes. How many minutes pass?"}
+{"id": "P010", "question": "Three trains are delayed by 9, 18, and 24 minutes. What is their average delay in minutes?"}
+{"id": "P011", "question": "A station announcement says a delay will last 4.5 minutes. How many seconds is that?"}
+{"id": "P012", "question": "Four trains have carriage numbers 28, 13, 42, and 19. What is the second-smallest carriage number?"}
+{"id": "P013", "question": "A runner trains for 19 weeks. Four weeks follow a different schedule. How many weeks follow the regular schedule?"}
+{"id": "P014", "question": "A swimmer practices 6.5 hours each week for 14 weeks. How many hours does the swimmer practice?"}
+{"id": "P015", "question": "A gym member trains 5 hours in each of 7 normal weeks, and 8 hours in each of 3 special weeks. What is the total number of hours?"}
+{"id": "P016", "question": "Five weekly workout times are 6, 11, 8, 9, and 17 hours. What is the median?"}
+{"id": "P017", "question": "Exercise time increased from 40 minutes to 54 minutes. What is the percent increase?"}
+{"id": "P018", "question": "A workout lasts 3.25 hours. How many minutes is that?"}
+{"id": "P019", "question": "A volunteer orders 7 dozen plastic cups. How many individual cups is that?"}
+{"id": "P020", "question": "A stall has 47 paper plates and twice as many napkins. How many napkins does it have?"}
+{"id": "P021", "question": "A charity table contains 76 cups, 93 dishes, and 44 spoons. How many utensils are there altogether?"}
+{"id": "P022", "question": "A charity shop charges 35 rupees per reusable cup. What is the total price of 19 cups?"}
+{"id": "P023", "question": "Dish counts at five stalls are 17, 27, 19, 23 and 35. What is the median dish count?"}
+{"id": "P024", "question": "A volunteer packs 92 cups into boxes that each hold at most 12 cups. What is the minimum number of boxes needed?"}
+{"id": "P025", "question": "A scrub recipe uses equal amounts of sugar and salt. If it uses 3.75 ounces of salt, how many ounces of sugar does it use?"}
+{"id": "P026", "question": "A scrub uses twice as much oil as zest. If it has 4.8 ounces of zest, how many ounces of oil are needed?"}
+{"id": "P027", "question": "A 21-ounce mixture has oil and powder in the ratio 4:3. How many ounces of oil are in the mixture?"}
+{"id": "P028", "question": "For a jar label, use 1 ounce = 28.35 grams. How many grams are 2 ounces?"}
+{"id": "P029", "question": "A jar has a measured volume of 17.6 ounces. What is its volume rounded to the nearest whole ounce?"}
+{"id": "P030", "question": "An ingredients bill includes four 19-rupee bags and three 28-rupee bottles. What is the total cost in rupees?"}
+{"id": "P031", "question": "A market seller buys 37 boxes of oranges and gives away 8 to a neighbor and 5 to a shelter. How many boxes remain?"}
+{"id": "P032", "question": "A farmer keeps 3/8 of 144 oranges and sells the rest. How many oranges are sold?"}
+{"id": "P033", "question": "Each crate contains 24 oranges. How many individual oranges are in 17 crates?"}
+{"id": "P034", "question": "One orange weighs 0.18 kg. What is the combined weight, in kilograms, of 35 oranges?"}
+{"id": "P035", "question": "At a stall, 37 oranges are sold for 12.50 rupees each. How much revenue is received in rupees?"}
+{"id": "P036", "question": "A truck must carry 238 oranges in crates that hold at most 25 oranges each. What is the minimum number of crates?"}
+{"id": "P037", "question": "A swimmer completed 35% of a 240-metre practice distance. How many metres did they swim?"}
+{"id": "P038", "question": "A boat travels 90 miles at a constant 6 miles per hour. How many hours does it take?"}
+{"id": "P039", "question": "A swimming trip takes 45 minutes for the first leg, 25 minutes resting, and 95 minutes for the second leg. How many minutes is the trip?"}
+{"id": "P040", "question": "Using 1 mile = 1.609 kilometres, convert a speed of 4 miles per hour into kilometres per hour."}
+{"id": "P041", "question": "Swimming speeds in three training sessions are 1.8, 2.2 and 2.0 miles per hour. What is their median speed?"}
+{"id": "P042", "question": "A rectangular lake is 24 km long and 13 km wide. What is its area in square kilometres?"}
+{"id": "P043", "question": "A florist plants 12 flowers that each require 1.25 pounds of soil. How many pounds of soil are needed?"}
+{"id": "P044", "question": "Fourteen roses each use 1.5 pounds of soil, and nine lilies each use 2.75 pounds. How many pounds of soil are used in total?"}
+{"id": "P045", "question": "A gardener starts with 80 pounds of soil and uses 17.5 pounds on roses and 22.25 pounds on lilies. How many pounds remain?"}
+{"id": "P046", "question": "Five flower heights are 9, 16, 12, 8 and 21 cm. What is the median height in cm?"}
+{"id": "P047", "question": "Exactly 17 out of 50 seeds germinated. What fraction of the seeds germinated? Give a decimal."}
+{"id": "P048", "question": "A florist has 59 flowerpots. Each shelf holds at most 8 pots. How many shelves are needed?"}
+{"id": "P049", "question": "An account contains 172 dollars. What is three-fourths of this amount in dollars?"}
+{"id": "P050", "question": "One friend has 65 dollars more than another friend who has 137 dollars. How many dollars does the first friend have?"}
+{"id": "P051", "question": "Three friends pool 45, 85 and 200 dollars and split the total equally. How many dollars does each receive?"}
+{"id": "P052", "question": "Use an exchange rate of 83 rupees per dollar. How many rupees are 28 dollars?"}
+{"id": "P053", "question": "A bank pays 6% simple interest per year on a $2500 deposit for two years. How many dollars of interest are paid?"}
+{"id": "P054", "question": "Three people have $75, $120 and $93. What is the second-largest amount in dollars?"}
+{"id": "P055", "question": "A group buys 48 small shirts and needs twice as many medium shirts. How many medium shirts are needed?"}
+{"id": "P056", "question": "A class needs seven fewer extra-large shirts than its 65 large shirts. How many extra-large shirts are needed?"}
+{"id": "P057", "question": "A team orders 22, 48, 36, 15 and 19 shirts in five sizes. How many shirts are ordered altogether?"}
+{"id": "P058", "question": "An invoice lists 23 shirts costing 17.50 dollars each. What is the total invoice in dollars?"}
+{"id": "P059", "question": "A shirt costs 84 rupees and has a 25% discount. What is the discount amount in rupees?"}
+{"id": "P060", "question": "Five uniform size codes are 4, 1, 3, 5 and 2. What is the median size code?"}
+{"id": "P061", "question": "A theme park sells adult tickets for 19 dollars and child tickets for 12 dollars. What is the cost for five adults and seven children?"}
+{"id": "P062", "question": "Park A charges $18 per adult and $9 per child, and Park B charges $15 per adult and $13 per child. What is the Park B total for 3 adults and 4 children?"}
+{"id": "P063", "question": "A family would pay 215 dollars at Park A or 183 dollars at Park B. How many dollars are saved by choosing Park B?"}
+{"id": "P064", "question": "Three parks list adult admission prices of 34, 18 and 26 dollars. What is the mean admission price?"}
+{"id": "P065", "question": "A park visitor parks a car for 2.75 hours. How many minutes is that?"}
+{"id": "P066", "question": "A park ticket costs 225 rupees before tax. What is 8% tax in rupees?"}
+{"id": "P067", "question": "A worker earns 21.50 dollars per hour for 8 normal working hours. How many dollars are earned for those hours?"}
+{"id": "P068", "question": "An employer pays 175% of a regular hourly wage of 28 dollars for overtime. What is the overtime rate in dollars per hour?"}
+{"id": "P069", "question": "A worker earns 160 dollars for regular hours and 31 dollars for each of 3 overtime hours. How much is total pay in dollars?"}
+{"id": "P070", "question": "A worker earns a fixed monthly salary of 3500 dollars. What is the annual salary in dollars?"}
+{"id": "P071", "question": "A worker receives 450, 650 and 700 dollars in three weeks. What is the median weekly pay?"}
+{"id": "P072", "question": "A salary calculation applies a flat 9% tax to 2700 dollars. What is the tax amount in dollars?"}

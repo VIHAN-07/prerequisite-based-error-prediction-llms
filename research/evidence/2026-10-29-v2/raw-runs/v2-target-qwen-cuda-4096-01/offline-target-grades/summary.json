@@ -1,0 +1,66 @@
+{
+  "kind": "DEVELOPMENT_ONLY_TARGET_BENCHMARK_AGREEMENT",
+  "model": "qwen/qwen3-4b",
+  "run_identity": "d8cd3ae99d445a295bc57ea99c778a9b141681cbef8433097ff3d3698ad01232",
+  "question_sha256": "65231e4d2a281637885ffa8a07c8d2af077613efa2074ae825d081edd9af9f66",
+  "total": 60,
+  "all": {
+    "BENCHMARK_MATCH": 51,
+    "BENCHMARK_DISAGREEMENT": 5,
+    "NEEDS_MANUAL_PARSE": 0,
+    "TRUNCATED": 4,
+    "API_ERROR": 0,
+    "UNSUPPORTED_FINISH": 0,
+    "NOT_RUN": 0
+  },
+  "by_source": {
+    "GSM8K": {
+      "BENCHMARK_MATCH": 40,
+      "BENCHMARK_DISAGREEMENT": 4,
+      "NEEDS_MANUAL_PARSE": 0,
+      "TRUNCATED": 4,
+      "API_ERROR": 0,
+      "UNSUPPORTED_FINISH": 0,
+      "NOT_RUN": 0
+    },
+    "SVAMP": {
+      "BENCHMARK_MATCH": 11,
+      "BENCHMARK_DISAGREEMENT": 1,
+      "NEEDS_MANUAL_PARSE": 0,
+      "TRUNCATED": 0,
+      "API_ERROR": 0,
+      "UNSUPPORTED_FINISH": 0,
+      "NOT_RUN": 0
+    }
+  },
+  "by_stratum": {
+    "GSM8K_6plus": {
+      "BENCHMARK_MATCH": 14,
+      "BENCHMARK_DISAGREEMENT": 3,
+      "NEEDS_MANUAL_PARSE": 0,
+      "TRUNCATED": 1,
+      "API_ERROR": 0,
+      "UNSUPPORTED_FINISH": 0,
+      "NOT_RUN": 0
+    },
+    "GSM8K_5step": {
+      "BENCHMARK_MATCH": 26,
+      "BENCHMARK_DISAGREEMENT": 1,
+      "NEEDS_MANUAL_PARSE": 0,
+      "TRUNCATED": 3,
+      "API_ERROR": 0,
+      "UNSUPPORTED_FINISH": 0,
+      "NOT_RUN": 0
+    },
+    "SVAMP_2ops": {
+      "BENCHMARK_MATCH": 11,
+      "BENCHMARK_DISAGREEMENT": 1,
+      "NEEDS_MANUAL_PARSE": 0,
+      "TRUNCATED": 0,
+      "API_ERROR": 0,
+      "UNSUPPORTED_FINISH": 0,
+      "NOT_RUN": 0
+    }
+  },
+  "warning": "BENCHMARK_DISAGREEMENT is NOT a human-confirmed mathematical error. Exclude unparseable/truncated from error-rate denominator, but report all. Study design selection and all 60 targets are development-exposed. No C/F hypothesis tested."
+}

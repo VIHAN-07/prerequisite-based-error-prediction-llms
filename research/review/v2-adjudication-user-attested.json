@@ -1,0 +1,164 @@
+{
+  "status": "USER_DIRECTED_ADOPTION_OF_AI_ASSISTED_ADJUDICATION_FOR_DEVELOPMENT_ANALYSIS",
+  "attested_date": "2026-10-29",
+  "attestation": "User requested to consider human adjudication done. This records their instruction, not verified independent signatures or blinded inter-rater agreement.",
+  "source": "RTX3050_V2_Phi3_29_Flagged_Adjudication.csv; original review fields remain unfilled; decisions are AI-assisted and adopted by user for exploratory report",
+  "exclusion_policy": "Exclude five prior-proposed ambiguous/invalid targets; retain all other 55.",
+  "qwen_corrections": {
+    "gsm8k-0807": {
+      "code": "CORRECT_EQUIVALENT_PERCENT",
+      "reason": "Qwen returned 0.7 for a requested 70 percent; normalized to the expected percentage representation only for this item."
+    }
+  },
+  "qwen_unresolved_truncation_policy": "Exclude from paired evaluable denominator, report count; never claim mathematical failure.",
+  "phi_flagged_decisions": {
+    "gsm8k-0783": {
+      "decision": "EXCLUDE_AMBIGUOUS",
+      "reason": "Counting 27 ride occasions vs 54 individual rider trips depends on whether plural \"they ride\" counts each person or joint riding; unclear unit.",
+      "source": "prior AI-assisted review; user adopts decisions for reviewer-facing analysis; no per-item independently signed audit present"
+    },
+    "gsm8k-0653": {
+      "decision": "EXCLUDE_AMBIGUOUS",
+      "reason": "\"Each hour after that is twice the cost\" can mean each subsequent hour costs $30 or each hour doubles again ($15,$30,$60). Benchmark 75, model 105.",
+      "source": "prior AI-assisted review; user adopts decisions for reviewer-facing analysis; no per-item independently signed audit present"
+    },
+    "gsm8k-1087": {
+      "decision": "CORRECT_RECOVERED",
+      "reason": "Final line is a sum: 67,500 + 11,250 + 52,500 = 131,250. Parser rejected expression although arithmetic and key agree.",
+      "source": "prior AI-assisted review; user adopts decisions for reviewer-facing analysis; no per-item independently signed audit present"
+    },
+    "gsm8k-0877": {
+      "decision": "MODEL_ERROR",
+      "reason": "Model computes 8,18,15 but adds them as 31 instead of 41.",
+      "source": "prior AI-assisted review; user adopts decisions for reviewer-facing analysis; no per-item independently signed audit present"
+    },
+    "gsm8k-0797": {
+      "decision": "EXCLUDE_AMBIGUOUS",
+      "reason": "\"Total amount ... after three months\" could request cumulative three-month payroll ($2,880,000) or month-three payroll ($1,040,000); model returns latter.",
+      "source": "prior AI-assisted review; user adopts decisions for reviewer-facing analysis; no per-item independently signed audit present"
+    },
+    "gsm8k-1095": {
+      "decision": "MODEL_ERROR",
+      "reason": "Model forgets Ellen took one unshaken can: 2 shaken / 8 remaining = 25%, not 2/11. Reported 18.18/100 is also not a clear percentage answer.",
+      "source": "prior AI-assisted review; user adopts decisions for reviewer-facing analysis; no per-item independently signed audit present"
+    },
+    "gsm8k-0954": {
+      "decision": "MODEL_ERROR",
+      "reason": "Model treats 10 PM to 6 AM as 6 rather than 8 hours; intended 480-23-5=452 minutes.",
+      "source": "prior AI-assisted review; user adopts decisions for reviewer-facing analysis; no per-item independently signed audit present"
+    },
+    "gsm8k-1076": {
+      "decision": "MODEL_ERROR",
+      "reason": "Model fails to apply 12-for-$15 + 3 singles for $6, and incorrectly claims $25 cannot cover purchase. Correct change $4 =16 quarters.",
+      "source": "prior AI-assisted review; user adopts decisions for reviewer-facing analysis; no per-item independently signed audit present"
+    },
+    "gsm8k-0531": {
+      "decision": "MODEL_ERROR",
+      "reason": "Counts seven regular 4-hour weeks plus 3 exceptional weeks, exceeding eight weeks; correct 5*4+2*5+6=36.",
+      "source": "prior AI-assisted review; user adopts decisions for reviewer-facing analysis; no per-item independently signed audit present"
+    },
+    "gsm8k-0444": {
+      "decision": "MODEL_ERROR",
+      "reason": "Reverses winner time difference; James total should be 180, not 160; his run takes 180-36-85=59 minutes.",
+      "source": "prior AI-assisted review; user adopts decisions for reviewer-facing analysis; no per-item independently signed audit present"
+    },
+    "gsm8k-0584": {
+      "decision": "MODEL_ERROR",
+      "reason": "Model adds 36+40+44 as 110; actual sum 120.",
+      "source": "prior AI-assisted review; user adopts decisions for reviewer-facing analysis; no per-item independently signed audit present"
+    },
+    "gsm8k-1078": {
+      "decision": "MODEL_ERROR",
+      "reason": "Leaves out second train\u2019s 5-minute dwell in time chain; correct total is 10+20+30+5+60+20=145.",
+      "source": "prior AI-assisted review; user adopts decisions for reviewer-facing analysis; no per-item independently signed audit present"
+    },
+    "gsm8k-0816": {
+      "decision": "MODEL_ERROR",
+      "reason": "Model misreads salt = twice zest, says y=x; correct 10-ounce mixture is 10z total, oil=4z=4.",
+      "source": "prior AI-assisted review; user adopts decisions for reviewer-facing analysis; no per-item independently signed audit present"
+    },
+    "gsm8k-1053": {
+      "decision": "CORRECT_RECOVERED",
+      "reason": "Final answer formatted as LaTex 110/1 or 110; matches key.",
+      "source": "prior AI-assisted review; user adopts decisions for reviewer-facing analysis; no per-item independently signed audit present"
+    },
+    "gsm8k-0577": {
+      "decision": "MODEL_ERROR",
+      "reason": "Model computes $14*216 as $30,080 instead of $3,024; total intended cost $11,232.",
+      "source": "prior AI-assisted review; user adopts decisions for reviewer-facing analysis; no per-item independently signed audit present"
+    },
+    "gsm8k-0710": {
+      "decision": "CORRECT_RECOVERED",
+      "reason": "Final answer is \"3000 (2400 + 600)\"; exact key matches.",
+      "source": "prior AI-assisted review; user adopts decisions for reviewer-facing analysis; no per-item independently signed audit present"
+    },
+    "gsm8k-0807": {
+      "decision": "MODEL_ERROR",
+      "reason": "Model computes 340+40+320 as 600; actually 700 of 1000 passed, or 70%.",
+      "source": "prior AI-assisted review; user adopts decisions for reviewer-facing analysis; no per-item independently signed audit present"
+    },
+    "gsm8k-1284": {
+      "decision": "CORRECT_RECOVERED",
+      "reason": "Final line \"$80 (earnings) - $20 (cost) = $60\" matches the key.",
+      "source": "prior AI-assisted review; user adopts decisions for reviewer-facing analysis; no per-item independently signed audit present"
+    },
+    "gsm8k-0642": {
+      "decision": "MODEL_ERROR",
+      "reason": "Model treats a one-time half-month bonus as a monthly recurring bonus; correct (21000*12)+10500=262500.",
+      "source": "prior AI-assisted review; user adopts decisions for reviewer-facing analysis; no per-item independently signed audit present"
+    },
+    "gsm8k-0973": {
+      "decision": "MODEL_ERROR",
+      "reason": "Computes 3/4 of 12 original boxes, not the 8 boxes remaining after four are given away; correct 6*20=120.",
+      "source": "prior AI-assisted review; user adopts decisions for reviewer-facing analysis; no per-item independently signed audit present"
+    },
+    "gsm8k-0579": {
+      "decision": "MODEL_ERROR",
+      "reason": "Model incorrectly simplifies (20+10)/5 as (30/2)/5; correct 30/5*8=48.",
+      "source": "prior AI-assisted review; user adopts decisions for reviewer-facing analysis; no per-item independently signed audit present"
+    },
+    "gsm8k-1216": {
+      "decision": "MODEL_ERROR",
+      "reason": "Model divides jar volume by packing efficiency instead of incorporating 0.15 cubic inch per bean; correct |900-(540/.15*.8*.3)|=36.",
+      "source": "prior AI-assisted review; user adopts decisions for reviewer-facing analysis; no per-item independently signed audit present"
+    },
+    "gsm8k-0722": {
+      "decision": "MODEL_ERROR",
+      "reason": "Model ignores one foot in each phase; correct 3*(300+250)+2*(200+200)=2450.",
+      "source": "prior AI-assisted review; user adopts decisions for reviewer-facing analysis; no per-item independently signed audit present"
+    },
+    "gsm8k-0928": {
+      "decision": "CORRECT_RECOVERED",
+      "reason": "Final expression 40,000 + 45,000 = 85,000 matches the key.",
+      "source": "prior AI-assisted review; user adopts decisions for reviewer-facing analysis; no per-item independently signed audit present"
+    },
+    "gsm8k-0354": {
+      "decision": "EXCLUDE_AMBIGUOUS",
+      "reason": "\"This was 30% of the time\" could refer to the six hours of shows (yielding 8 hours sightseeing) or all listed 15 hours (yielding 20). Benchmark chooses latter.",
+      "source": "prior AI-assisted review; user adopts decisions for reviewer-facing analysis; no per-item independently signed audit present"
+    },
+    "gsm8k-1073": {
+      "decision": "MODEL_ERROR",
+      "reason": "Model treats $60 each as post-spending remaining funds, not initial funds; correct $45+$40=$85.",
+      "source": "prior AI-assisted review; user adopts decisions for reviewer-facing analysis; no per-item independently signed audit present"
+    },
+    "gsm8k-0535": {
+      "decision": "MODEL_ERROR",
+      "reason": "Problem specifies two equal groups of boys and girls: ten each. Model changes this to a 1:2 split and double-counts number of girls; key 300 each.",
+      "source": "prior AI-assisted review; user adopts decisions for reviewer-facing analysis; no per-item independently signed audit present"
+    },
+    "gsm8k-1146": {
+      "decision": "MODEL_ERROR",
+      "reason": "Model treats bouquet sunflowers as needing to cost $2 each, confusing unit-price bundles, and uses wrong revenue to infer bouquet counts; correct 3*(26/2+56/8*12)=291.",
+      "source": "prior AI-assisted review; user adopts decisions for reviewer-facing analysis; no per-item independently signed audit present"
+    },
+    "svamp-0998": {
+      "decision": "EXCLUDE_INVALID",
+      "reason": "Internally inconsistent: total 55 seeds, 15 per flower bed, yet 60 seeds are said to grow per bed; fractional beds and the benchmark 220 flowers are physically contradictory.",
+      "source": "prior AI-assisted review; user adopts decisions for reviewer-facing analysis; no per-item independently signed audit present"
+    }
+  },
+  "unflagged_phi_policy": "Treat benchmark matches as provisionally correct; benchmark-gold validity quality control is limited and must be disclosed.",
+  "causal_claims": "Forbidden: these data do not include V2 C/F prerequisite probe outcomes.",
+  "confirmatory_claims": "Forbidden: development selection/post-hoc review, no preregistered heldout evaluation."
+}

@@ -1,0 +1,15 @@
+{
+  "source": "RTX3050_CF_Adjudication_AI_Delegated_Decisions(1).xlsx",
+  "sheet": "72-probe proposed set",
+  "status": "AI-delegated candidate; nine changed wordings lack both personal re-signoffs",
+  "targets": 12,
+  "candidate_probes": 72,
+  "C": 36,
+  "F": 36,
+  "changed_wording": 9,
+  "retained_flagged": 1,
+  "not_empirically_calibrated": true,
+  "not_confirmatory": true,
+  "sha256_questions": "2d4dc0792e6377e686ebba7691c4f3514d4369d62fb71ee11e70fe5e83e701c9",
+  "sha256_keys": "80f6f34a1bea9a4e6b677ab54311627beeeaa3beb47a0aaddd82b4f42b8a28bc"
+}

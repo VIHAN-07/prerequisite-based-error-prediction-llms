@@ -1,0 +1,10 @@
+id,source,dev_stratum,benchmark_key,parsed_answer,status,parse_status,finish_reason,seconds,tokens,human_review,independent_answer,reviewer_1,reviewer_2,gold_validity,actual_mathematical_error,adjudication_notes
+"gsm8k-0783","GSM8K","GSM8K_6plus","54/1","27/1","BENCHMARK_DISAGREEMENT","parsed","stop","14.407","507","PENDING","","","","","",""
+"gsm8k-0653","GSM8K","GSM8K_6plus","75/1","105/1","BENCHMARK_DISAGREEMENT","parsed","stop","26.223","862","PENDING","","","","","",""
+"gsm8k-0797","GSM8K","GSM8K_6plus","2880000/1","","TRUNCATED","not_run","length","114.842","4096","PENDING","","","","","",""
+"gsm8k-0954","GSM8K","GSM8K_6plus","452/1","475/1","BENCHMARK_DISAGREEMENT","parsed","stop","100.062","3752","PENDING","","","","","",""
+"gsm8k-0807","GSM8K","GSM8K_5step","70/1","7/10","BENCHMARK_DISAGREEMENT","parsed","stop","29.049","1075","PENDING","","","","","",""
+"gsm8k-0642","GSM8K","GSM8K_5step","262500/1","","TRUNCATED","not_run","length","112.023","4096","PENDING","","","","","",""
+"gsm8k-0354","GSM8K","GSM8K_5step","20/1","","TRUNCATED","not_run","length","98.023","4096","PENDING","","","","","",""
+"gsm8k-0435","GSM8K","GSM8K_5step","5/1","","TRUNCATED","not_run","length","113.236","4096","PENDING","","","","","",""
+"svamp-0998","SVAMP","SVAMP_2ops","220/1","60/1","BENCHMARK_DISAGREEMENT","parsed","stop","108.747","3879","PENDING","","","","","",""

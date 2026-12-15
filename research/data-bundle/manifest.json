@@ -1,0 +1,116 @@
+[
+  {
+    "path": "artifacts/groq_real_runs/pilot_m1_report.json",
+    "compressed": "data-bundle/artifacts/groq_real_runs/pilot_m1_report.json.gz",
+    "size": 447571,
+    "sha256": "7bfadb264ab62c78e235c571fe7cb919e6bc9a89d7dbe3518ee3ac44e794412a"
+  },
+  {
+    "path": "artifacts/groq_real_runs/pilot_m2_report.json",
+    "compressed": "data-bundle/artifacts/groq_real_runs/pilot_m2_report.json.gz",
+    "size": 884340,
+    "sha256": "f8f383f9153fa67565136d0d34aa9286d3a1f90fdd599481be38fe25b9374986"
+  },
+  {
+    "path": "data/manifests/confirmatory_cohort_manifest.json",
+    "compressed": "data-bundle/data/manifests/confirmatory_cohort_manifest.json.gz",
+    "size": 458904,
+    "sha256": "8f15083a1c7af68f2f33b4ad66cc276f9ac6f5eaef9fcc47bd94463c0f9207aa"
+  },
+  {
+    "path": "data/raw/gsm8k_test.jsonl",
+    "compressed": "data-bundle/data/raw/gsm8k_test.jsonl.gz",
+    "size": 749738,
+    "sha256": "3730d312f6e3440559ace48831e51066acaca737f6eabec99bccb9e4b3c39d14"
+  },
+  {
+    "path": "data/raw/svamp.json",
+    "compressed": "data-bundle/data/raw/svamp.json.gz",
+    "size": 339970,
+    "sha256": "5be77703a6d891ae476d7c082787ad361392aa02453b132516cdd5f4e7934e3e"
+  },
+  {
+    "path": "data/reviewed_main.jsonl",
+    "compressed": "data-bundle/data/reviewed_main.jsonl.gz",
+    "size": 4434527,
+    "sha256": "b472abf3ab01c9bd69a13b7337b53c72ad6d52d3c126dec0946031f4883fa8c0"
+  },
+  {
+    "path": "data/reviewed_main_folded.jsonl",
+    "compressed": "data-bundle/data/reviewed_main_folded.jsonl.gz",
+    "size": 3339315,
+    "sha256": "898945155707853ff7fd18c6deb5306ee9da6ad31bfea44ebd189734d0de193d"
+  },
+  {
+    "path": "data/reviewed_main_raw.jsonl",
+    "compressed": "data-bundle/data/reviewed_main_raw.jsonl.gz",
+    "size": 3339315,
+    "sha256": "898945155707853ff7fd18c6deb5306ee9da6ad31bfea44ebd189734d0de193d"
+  },
+  {
+    "path": "data/reviewed_pilot.jsonl",
+    "compressed": "data-bundle/data/reviewed_pilot.jsonl.gz",
+    "size": 567332,
+    "sha256": "a1dfe38198df44f840e0b6261297c35ac1d0f2b32e533f8cbb4f71ee156f005e"
+  },
+  {
+    "path": "derived/source-verification/gsm8k_test.jsonl",
+    "compressed": "data-bundle/derived/source-verification/gsm8k_test.jsonl.gz",
+    "size": 749738,
+    "sha256": "3730d312f6e3440559ace48831e51066acaca737f6eabec99bccb9e4b3c39d14"
+  },
+  {
+    "path": "derived/source-verification/svamp.json",
+    "compressed": "data-bundle/derived/source-verification/svamp.json.gz",
+    "size": 339970,
+    "sha256": "5be77703a6d891ae476d7c082787ad361392aa02453b132516cdd5f4e7934e3e"
+  },
+  {
+    "path": "evidence/2026-10-29-v2/raw-runs/v2-target-qwen-cuda-4096-01/responses.jsonl",
+    "compressed": "data-bundle/evidence/2026-10-29-v2/raw-runs/v2-target-qwen-cuda-4096-01/responses.jsonl.gz",
+    "size": 254973,
+    "sha256": "ec174ea5f573b2405f95f19a97d0a46245add750dbfe0816709dd638c67876c0"
+  },
+  {
+    "path": "hardcore/private_keys.json",
+    "compressed": "data-bundle/hardcore/private_keys.json.gz",
+    "size": 371066,
+    "sha256": "5fe3ea5db06422841569de0c9be14b33df3438b8daa991b008ab882646e2b7b5"
+  },
+  {
+    "path": "hardcore/probe_review.csv",
+    "compressed": "data-bundle/hardcore/probe_review.csv.gz",
+    "size": 588170,
+    "sha256": "2411291b88d5abe819a55022824eb09716d83d5fab578b92a87050cba2b9b0ca"
+  },
+  {
+    "path": "hardcore/questions.jsonl",
+    "compressed": "data-bundle/hardcore/questions.jsonl.gz",
+    "size": 349785,
+    "sha256": "2ca4eae772a4100b271cb00a689f5a08f1571590e0f58284d0d10b72afb8c438"
+  },
+  {
+    "path": "review/calibration-candidates.jsonl",
+    "compressed": "data-bundle/review/calibration-candidates.jsonl.gz",
+    "size": 887573,
+    "sha256": "68b805bb44d123a260776854764808f68e423bd7d15049c6bdbaa519ae125df6"
+  },
+  {
+    "path": "review/calibration-review-template.csv",
+    "compressed": "data-bundle/review/calibration-review-template.csv.gz",
+    "size": 252621,
+    "sha256": "faec4cd45e8864166a833f29ffd08e3ef0940ae891a987a30dcc3b1f368493fd"
+  },
+  {
+    "path": "review/target-candidates.jsonl",
+    "compressed": "data-bundle/review/target-candidates.jsonl.gz",
+    "size": 2964122,
+    "sha256": "68da7794610fd0774e95f72ae4e5edde884482d66ddf5b4fc496548878c1ca4e"
+  },
+  {
+    "path": "review/target-review-template.csv",
+    "compressed": "data-bundle/review/target-review-template.csv.gz",
+    "size": 537370,
+    "sha256": "f564d279de896546a5a7724f108e8ae2b7aa6a73a3216d8960a369aef707d92b"
+  }
+]

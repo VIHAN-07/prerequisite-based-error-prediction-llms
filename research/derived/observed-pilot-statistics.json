@@ -1,0 +1,37 @@
+{
+  "kind": "SAVED HISTORICAL PILOT EXPLORATORY",
+  "new_external_model_calls": 0,
+  "origin": "reproduce-pilot saved provider traces with eight SHA256 locked source files",
+  "saved_provider_calls": 400,
+  "model_target_instances": 40,
+  "operationally_unavailable_first_answers": 9,
+  "initial": {
+    "n": 31,
+    "gold_disagreements": 1,
+    "rate": 0.03225806451612903,
+    "clopper_pearson_95": [
+      0.0008163700718466504,
+      0.1670211162302278
+    ]
+  },
+  "excluding_disputed": {
+    "n": 30,
+    "gold_disagreements": 0,
+    "rate": 0,
+    "clopper_pearson_95": [
+      0,
+      0.11570330822202779
+    ],
+    "exclusion": "both responses from ambiguous pilot-gsm8k-0007"
+  },
+  "inferences_not_supported": [
+    "C vs F (no near-miss historical arm)",
+    "independent human answer adjudication",
+    "confirmatory error prediction utility",
+    "population prevalence",
+    "causal mathematical competence",
+    "80% power or precision for AP difference"
+  ],
+  "uncertainty_note": "Exact Clopper-Pearson intervals require independent Bernoulli trials for population coverage; the convenience target sample and paired model responses violate that assumption. These intervals are descriptive mathematical sensitivity calculations, not population uncertainty bounds.",
+  "source_integrity": "Verify with npm run pilot:reproduce and npm run audit:readiness; saved request IDs are not authenticated by a third party."
+}

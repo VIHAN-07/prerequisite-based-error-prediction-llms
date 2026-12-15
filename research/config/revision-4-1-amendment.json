@@ -1,0 +1,20 @@
+{
+  "revision": "4.1",
+  "date": "2026-10-22",
+  "status": "UNREGISTERED_PRE_TEST_CORRECTION",
+  "new_provider_inference_calls": 0,
+  "human_approval": "PENDING",
+  "changes": [
+    "Use one generator-range specification for calibration and fresh C/D/F probes; B range unchanged",
+    "Exclude calibration question texts from fresh study probes and screen within-target duplication",
+    "Include exploratory JavaScript in the code fingerprint",
+    "Add fixed 20-target, 40-logical-request development feasibility workflow with exposure recording and partial-run-aware reporting"
+  ],
+  "feasibility_scope": "Benchmark agreement only; no C/F comparison, human-validation claim or final-outcome inference",
+  "final_design_changed": false,
+  "limits": [
+    "Disclosure filtering can still change conditional probe difficulty",
+    "Independent construction review and measured calibration remain necessary",
+    "No positive result, novelty or publication acceptance is guaranteed"
+  ]
+}
